@@ -6,6 +6,7 @@ Known upstream sources include:
 
 - `Leonxlnx/taste-skill` (MIT): design-taste-frontend, design-taste-frontend-v1, brandkit, industrial-brutalist-ui, gpt-taste, image-to-code, imagegen-frontend-mobile, imagegen-frontend-web, minimalist-ui, redesign-existing-projects, high-end-visual-design, stitch-design-taste
 - `emilkowalski/skill` (MIT): emil-design-eng
+- `emilkowalski/skills`: apple-design; no repository license was detected during packaging
 - `affaan-m/ECC` (MIT): design-system
 - `garrytan/gstack` (MIT): plan-design-review
 - `anthropics/knowledge-work-plugins` (Apache-2.0): design-handoff

@@ -21,7 +21,7 @@ for (const file of requiredFiles.filter((file) => file.endsWith(".json"))) {
 
 const skillEntries = await fs.readdir(path.join(root, "skills"), { withFileTypes: true });
 const skillFolders = skillEntries.filter((entry) => entry.isDirectory());
-if (skillFolders.length !== 51) throw new Error(`Expected 51 skills, found ${skillFolders.length}`);
+if (skillFolders.length !== 52) throw new Error(`Expected 52 skills, found ${skillFolders.length}`);
 
 for (const skill of skillFolders) await fs.access(path.join(root, "skills", skill.name, "SKILL.md"));
 
@@ -41,6 +41,6 @@ await new Promise((resolve, reject) => {
 const messages = output.trim().split("\n").map((line) => JSON.parse(line));
 if (messages.length !== 2 || messages.some((message) => message.error)) throw new Error("MCP smoke test failed");
 const listPayload = JSON.parse(messages[1].result.content[0].text);
-if (listPayload.count !== 51) throw new Error(`MCP listed ${listPayload.count} skills instead of 51`);
+if (listPayload.count !== 52) throw new Error(`MCP listed ${listPayload.count} skills instead of 52`);
 
-console.log("Validated 51 skills, 6 manifests/configs, and the MCP server.");
+console.log("Validated 52 skills, 6 manifests/configs, and the MCP server.");

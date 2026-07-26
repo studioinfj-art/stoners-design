@@ -37,6 +37,6 @@ const called = await post({
   params: { name: "list_design_skills", arguments: {} }
 });
 const catalog = JSON.parse(called.result?.content?.[0]?.text ?? "{}");
-if (catalog.count !== 51) throw new Error(`Expected 51 skills, got ${catalog.count}`);
+if (catalog.count !== 52) throw new Error(`Expected 52 skills, got ${catalog.count}`);
 
 console.log("Remote MCP transport passed initialize, tools/list, and tools/call checks.");
