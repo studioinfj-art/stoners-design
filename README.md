@@ -52,19 +52,19 @@ Use the repository's `skills/` directory as a skill source, or install individua
 Use the hosted Streamable HTTP endpoint:
 
 ```text
-https://stoners-design-mcp.vercel.app/mcp
+https://stoners-design-mcp-remote.vercel.app/mcp
 ```
 
 Codex:
 
 ```bash
-codex mcp add stoners-design --url https://stoners-design-mcp.vercel.app/mcp
+codex mcp add stoners-design --url https://stoners-design-mcp-remote.vercel.app/mcp
 ```
 
 Claude Code:
 
 ```bash
-claude mcp add --transport http stoners-design https://stoners-design-mcp.vercel.app/mcp
+claude mcp add --transport http stoners-design https://stoners-design-mcp-remote.vercel.app/mcp
 ```
 
 For other clients, choose the Streamable HTTP transport and paste the same endpoint.
