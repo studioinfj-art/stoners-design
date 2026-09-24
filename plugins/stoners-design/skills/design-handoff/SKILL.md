@@ -130,3 +130,7 @@ If **~~project tracker** is connected:
 1. **Share the Figma link** — I can pull exact measurements, tokens, and component info.
 2. **Mention edge cases** — "What happens with 100 items?" helps me spec boundary conditions.
 3. **Specify the tech stack** — "We use React + Tailwind" helps me give relevant implementation notes.
+
+## Instagram design fieldnotes
+
+Use when translating visual feedback into an actionable engineering change. Read [the source-linked fieldnotes](references/instagram-design-fieldnotes.md). Apply only the relevant checks; review depth and evidence limits are recorded there.

@@ -2,9 +2,13 @@
 
 # Stoner's Design
 
-52 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
+63 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
 
 The repository combines the open `SKILL.md` format with native manifests for Codex, Claude Code, Gemini CLI, GitHub Copilot CLI, and compatible Cursor workflows. It also includes a dependency-free MCP server for clients that support Streamable HTTP or stdio.
+
+## September 2026 update
+
+10 new skills: prompt-from-output, top-designers-skill, chatgpt-apps, pdf, transcribe, playwright, vercel-deploy, migrate-to-codex, design-patterns, and full-output-enforcement. The collection now includes 63 skills, with refreshed UX critique, design systems, product strategy, handoff, and portfolio guidance.
 
 ## What it can do
 

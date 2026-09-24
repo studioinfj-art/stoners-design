@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt From Output"
+  short_description: "Turn desired outputs into stronger prompts"
+  default_prompt: "Use $prompt-from-output to turn this desired result into a clear, testable AI prompt."

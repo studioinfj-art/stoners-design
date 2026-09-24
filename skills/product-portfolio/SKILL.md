@@ -58,3 +58,7 @@ Design the portfolio for hiring decisions, not self-expression first. Start with
 - Keep portfolio copy skimmable: short headings, short paragraphs, proof-first bullets, and clear project metadata.
 - Separate strategy notes from candidate-facing copy so the user can paste usable content without cleanup.
 - Flag unverifiable claims, missing outcomes, weak project selection, unclear role contribution, and buried contact paths.
+
+## Instagram design fieldnotes
+
+Use when a case study hides reasoning behind polished screens. Read [the source-linked fieldnotes](references/instagram-design-fieldnotes.md). Apply only the relevant checks; review depth and evidence limits are recorded there.

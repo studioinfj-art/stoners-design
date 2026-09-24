@@ -85,3 +85,11 @@ Load `references/apple-wwdc26-design.md` when auditing or generating systems for
 ```
 /design-system slop-check
 ```
+
+## Instagram design fieldnotes
+
+Use for deciding system scope, production readiness, and decision governance. Read [the source-linked fieldnotes](references/instagram-design-fieldnotes.md). Apply only the relevant checks; review depth and evidence limits are recorded there.
+
+## Pablo Stanley course fieldnotes
+
+Use for composing text roles, separating component properties and states, and testing primitives in complete screens. Read [the course fieldnotes](references/pablo-stanley-course-fieldnotes.md). The reference includes all lesson text, full video narration, sampled demonstrations, and PDF review. Review coverage and evidence limits are explicit in the reference.

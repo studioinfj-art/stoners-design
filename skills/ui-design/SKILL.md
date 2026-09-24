@@ -83,6 +83,10 @@ Before styling the final surface, define the state system for the screen or comp
 - Psychology patterns such as peak-end rule, serial position effect, Zeigarnik effect, anticipation, and completion bias can shape flow memory, but must not become deceptive dark patterns.
 - Dark-pattern checks are part of visual quality. Do not use confusing hierarchy, hidden opt-outs, forced choices, fake urgency, confirm-shaming, or visual misdirection to improve conversion.
 
+### Step 2B: Review visual relationships
+
+Read [UI/UX Bible eye-test guidance](references/ui-ux-bible-eye-test.md) when designing or reviewing screens. Apply its hierarchy, grouping, type, alignment, density, colour, and component-consistency checks to each in-scope screen and materially different state, then repeat on the rendered result in Step 5. Judge decisions against the user's task, preserve useful information density, and express findings as a visible observation, likely consequence, and concrete correction. Use its form, progress-state, and generated-UI guidance when relevant; controlled broken variants are optional teaching tools.
+
 ### Step 3: Use targeted inspiration only when needed
 
 Use 21st.dev only for specific components that benefit from references.
@@ -131,3 +135,11 @@ In the final response, include:
 - Framework used (default Next.js or user override)
 - Concrete files changed
 - Validation status (what was run and what was not)
+
+## Instagram design fieldnotes
+
+Use for optimistic updates, type selection, non-color cues, and responsive behavior. Read [the source-linked fieldnotes](references/instagram-design-fieldnotes.md). Apply only the relevant checks; review depth and evidence limits are recorded there.
+
+## Pablo Stanley course fieldnotes
+
+Use for typography calibration, readable text on changing images, restrained brand color, and comparing compositions. Read [the course fieldnotes](references/pablo-stanley-course-fieldnotes.md). The reference includes all lesson text, full video narration, sampled demonstrations, and PDF review. Review coverage and evidence limits are explicit in the reference.

@@ -366,3 +366,11 @@ Sexta:   Testar — 5 usuarios, insights, iterar
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+## Instagram design fieldnotes
+
+Use for perceived waiting, ethical engagement, and observation-based design exploration. Read [the source-linked fieldnotes](references/instagram-design-fieldnotes.md). Apply only the relevant checks; review depth and evidence limits are recorded there.
+
+## Pablo Stanley course fieldnotes
+
+Use for choosing a design activity based on uncertainty and translating course principles into task-specific checks. Read [the course fieldnotes](references/pablo-stanley-course-fieldnotes.md). The reference includes all lesson text, full video narration, sampled demonstrations, and PDF review. Review coverage and evidence limits are explicit in the reference.

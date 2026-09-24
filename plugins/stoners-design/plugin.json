@@ -1,7 +1,7 @@
 {
   "name": "stoners-design",
-  "description": "52 design skills and a searchable design MCP for GitHub Copilot CLI and compatible plugin clients.",
-  "version": "0.4.0",
+  "description": "63 design skills and a searchable design MCP for GitHub Copilot CLI and compatible plugin clients.",
+  "version": "0.5.0",
   "author": {
     "name": "Ashish Ranjan"
   },

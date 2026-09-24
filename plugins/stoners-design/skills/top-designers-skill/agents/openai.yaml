@@ -1,0 +1,7 @@
+interface:
+  display_name: "Top Designer's Skill"
+  short_description: "Apply Smith, Scher and Ive to relevant design work"
+  default_prompt: "Use $top-designers-skill to choose and apply the relevant design approach to this project."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "HVDesignSystem"
+  short_description: "HV patient dashboard design system"
+  brand_color: "#2D5BE3"
+  default_prompt: "Use $hv-design-system to design or review an HV patient dashboard screen."
