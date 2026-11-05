@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jalaalrd/anti-ai-slop-writing",
+  "catalog_url": "https://www.ui-skills.com/skills/jalaalrd/anti-ai-slop-writing",
+  "source_url": "https://raw.githubusercontent.com/jalaalrd/anti-ai-slop-writing/main/skills/anti-ai-slop-writing/SKILL.md",
+  "original_sha256": "90d1ad351c51a033a079708a6ef2cfaea104c35806dd0dbfb46abe5836735211",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

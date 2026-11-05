@@ -1,0 +1,13 @@
+{
+  "catalog_key": "raphaelsalaja/pseudo-elements",
+  "catalog_url": "https://www.ui-skills.com/skills/raphaelsalaja/pseudo-elements",
+  "source_url": "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/pseudo-elements/SKILL.md",
+  "original_sha256": "c8375d1e6b61b216139b935ad5f1968fdeb06eb30fb795f74a7f2fe3489849f2",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "AccessLint/contrast-checker",
+  "catalog_url": "https://www.ui-skills.com/skills/AccessLint/contrast-checker",
+  "source_url": "https://raw.githubusercontent.com/AccessLint/claude-marketplace/main/plugins/accesslint/skills/accessibility-inspect/SKILL.md",
+  "original_sha256": "3a3ac56289191371509130a83f3b86152174c8464ad2464e0d9b49c7d2e86b94",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

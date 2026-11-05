@@ -1,0 +1,13 @@
+{
+  "catalog_key": "iart-ai/ascii-animation",
+  "catalog_url": "https://www.ui-skills.com/skills/iart-ai/ascii-animation",
+  "source_url": "https://raw.githubusercontent.com/iart-ai/web-animation-skills/main/skills/ascii-animation/SKILL.md",
+  "original_sha256": "a2f45a09e0e6e7582da27ee509e3350fa5dd1b8492fdb3411d80bee7a15c4eea",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

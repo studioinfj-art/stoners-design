@@ -1,0 +1,13 @@
+{
+  "catalog_key": "mrstev3n/balise-ux-writing",
+  "catalog_url": "https://www.ui-skills.com/skills/mrstev3n/balise-ux-writing",
+  "source_url": "https://raw.githubusercontent.com/mrstev3n/balise-skills/main/skills/balise-ux-writing/SKILL.md",
+  "original_sha256": "3331b6dd0db544e1524eb36fbc985033935f49ab9a93ddff19b83b2c58bdbc18",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

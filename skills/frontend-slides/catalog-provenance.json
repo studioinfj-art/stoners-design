@@ -1,0 +1,13 @@
+{
+  "catalog_key": "zarazhangrui/frontend-slides",
+  "catalog_url": "https://www.ui-skills.com/skills/zarazhangrui/frontend-slides",
+  "source_url": "https://raw.githubusercontent.com/zarazhangrui/frontend-slides/main/SKILL.md",
+  "original_sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

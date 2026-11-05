@@ -1,22 +1,23 @@
 ---
 name: plan-design-review
-description: Designer's eye plan review — interactive, like CEO and Eng review. (gstack)
+description: "Designer's eye plan review — interactive, like CEO and Eng review. (gstack)"
 allowed-tools:
-  - Read
-  - Edit
-  - Grep
-  - Glob
-  - Bash
-  - AskUserQuestion
+- Read
+- Edit
+- Grep
+- Glob
+- Bash
+- AskUserQuestion
 metadata:
   preamble-tier: 3
   interactive: true
   version: 2.0.0
   triggers:
-    - design plan review
-    - review ux plan
-    - check design decisions
+  - design plan review
+  - review ux plan
+  - check design decisions
 ---
+
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->
 

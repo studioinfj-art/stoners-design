@@ -1,0 +1,13 @@
+{
+  "catalog_key": "AccessLint/audit-and-fix",
+  "catalog_url": "https://www.ui-skills.com/skills/AccessLint/audit-and-fix",
+  "source_url": "https://raw.githubusercontent.com/AccessLint/claude-marketplace/main/plugins/accesslint/skills/accessibility-audit/SKILL.md",
+  "original_sha256": "fa1f1af1f043a075a93e989b35d00e74c1539cfe840dd69b70c4a00625eb9e44",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "cloudai-x/threejs-interaction",
+  "catalog_url": "https://www.ui-skills.com/skills/cloudai-x/threejs-interaction",
+  "source_url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-interaction/SKILL.md",
+  "original_sha256": "46f60f3235aa11f2b89320cc2fb5b0adc167f3e8f0c717ba60ad1b006b41621f",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,8 +1,8 @@
 ---
 name: design-handoff
-description: Generate developer handoff specs from a design. Use when a design is ready for engineering and needs a spec sheet covering layout, design tokens, component props, interaction states, responsive breakpoints, edge cases, and animation details.
+description: "Generate developer handoff specs from a design. Use when a design is ready for engineering and needs a spec sheet covering layout, design tokens, component props, interaction states, responsive breakpoints, edge cases, and animation details."
 metadata:
-  argument-hint: "<Figma URL or design description>"
+  argument-hint: <Figma URL or design description>
 ---
 
 # /design-handoff

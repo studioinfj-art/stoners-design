@@ -1,0 +1,13 @@
+{
+  "catalog_key": "ibelick/create-design-md",
+  "catalog_url": "https://www.ui-skills.com/skills/ibelick/create-design-md",
+  "source_url": "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/create-design-md/SKILL.md",
+  "original_sha256": "adba4fa94a9ca0291811ac26405e8fe15c1a6375743a80971c6f895bb837eeed",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

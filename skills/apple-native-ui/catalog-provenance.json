@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/apple-native-ui",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/apple-native-ui",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/apple-native-ui/SKILL.md",
+  "original_sha256": "52d15ffd4b97f9fedfacd9745c838e745cf312c5650fdd6bc4edeff7c6d58000",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

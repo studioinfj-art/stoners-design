@@ -1,0 +1,13 @@
+{
+  "catalog_key": "figma/figma-swiftui",
+  "catalog_url": "https://www.ui-skills.com/skills/figma/figma-swiftui",
+  "source_url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills/figma-swiftui/SKILL.md",
+  "original_sha256": "868c4defe2c0854f5a3e27594d3fa0f20347c86a9b15d103483b7488bfa8affe",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

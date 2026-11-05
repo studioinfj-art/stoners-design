@@ -1,0 +1,13 @@
+{
+  "catalog_key": "elithrar/neo-industrial-design",
+  "catalog_url": "https://www.ui-skills.com/skills/elithrar/neo-industrial-design",
+  "source_url": "https://raw.githubusercontent.com/elithrar/dotfiles/main/.agents/skills/neo-industrial-design/SKILL.md",
+  "original_sha256": "10602e7262cee75b77531a940dab185f3210121734dddc9c92b8e97491e541c3",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

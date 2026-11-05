@@ -1,0 +1,13 @@
+{
+  "catalog_key": "figma/figma-use-motion",
+  "catalog_url": "https://www.ui-skills.com/skills/figma/figma-use-motion",
+  "source_url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills/figma-use-motion/SKILL.md",
+  "original_sha256": "399193f13154f9d515d5265f301aeaf39b9ff14ef6d67b50123b657ef0dfacc0",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "arifszn/slide-wright",
+  "catalog_url": "https://www.ui-skills.com/skills/arifszn/slide-wright",
+  "source_url": "https://raw.githubusercontent.com/arifszn/slide-wright/main/SKILL.md",
+  "original_sha256": "63b1e06e907043df4bae44d819505ed48243876b330d048d61a5e5d2b7aea8f0",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

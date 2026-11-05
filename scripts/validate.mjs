@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { spawn } from "node:child_process";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const expected = JSON.parse(await fs.readFile(path.join(root, "skill-catalog.json"), "utf8"));
 const requiredFiles = [
   ".codex-plugin/plugin.json",
   ".claude-plugin/plugin.json",
@@ -21,7 +22,7 @@ for (const file of requiredFiles.filter((file) => file.endsWith(".json"))) {
 
 const skillEntries = await fs.readdir(path.join(root, "skills"), { withFileTypes: true });
 const skillFolders = skillEntries.filter((entry) => entry.isDirectory());
-if (skillFolders.length !== 63) throw new Error(`Expected 63 skills, found ${skillFolders.length}`);
+if (skillFolders.length !== expected.count) throw new Error(`Expected ${expected.count} skills, found ${skillFolders.length}`);
 
 for (const skill of skillFolders) await fs.access(path.join(root, "skills", skill.name, "SKILL.md"));
 
@@ -41,6 +42,9 @@ await new Promise((resolve, reject) => {
 const messages = output.trim().split("\n").map((line) => JSON.parse(line));
 if (messages.length !== 2 || messages.some((message) => message.error)) throw new Error("MCP smoke test failed");
 const listPayload = JSON.parse(messages[1].result.content[0].text);
-if (listPayload.count !== 63) throw new Error(`MCP listed ${listPayload.count} skills instead of 63`);
+if (listPayload.count !== expected.count) throw new Error(`MCP listed ${listPayload.count} skills instead of ${expected.count}`);
+const names = listPayload.skills.map((skill) => skill.name);
+if (new Set(names).size !== expected.count) throw new Error("Duplicate names in the MCP catalogue");
+if (expected.skills.some((skill) => !names.includes(skill.name))) throw new Error("MCP catalogue is missing an indexed skill");
 
-console.log("Validated 63 skills, 6 manifests/configs, and the MCP server.");
+console.log(`Validated ${expected.count} skills, manifests/configs, and the MCP server.`);

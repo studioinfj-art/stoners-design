@@ -1,0 +1,13 @@
+{
+  "catalog_key": "ibelick/baseline-ui",
+  "catalog_url": "https://www.ui-skills.com/skills/ibelick/baseline-ui",
+  "source_url": "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/baseline-ui/SKILL.md",
+  "original_sha256": "fea3322f36d58fdafafce2aef56e4556dd2ac7b20876b7dff7d8be7f25fa597f",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "memex-lab/product-launch-video",
+  "catalog_url": "https://www.ui-skills.com/skills/memex-lab/product-launch-video",
+  "source_url": "https://raw.githubusercontent.com/memex-lab/product-launch-video-skill/main/skills/product-launch-video/SKILL.md",
+  "original_sha256": "7608467709e563fe201ae9e4f4e32d7515c9605b91510dc8baaefccb5f16ee85",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

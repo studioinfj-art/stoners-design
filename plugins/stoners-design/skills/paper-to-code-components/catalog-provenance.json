@@ -1,0 +1,13 @@
+{
+  "catalog_key": "millionco/paper-to-code-components",
+  "catalog_url": "https://www.ui-skills.com/skills/millionco/paper-to-code-components",
+  "source_url": "https://raw.githubusercontent.com/millionco/skills/main/skills/paper-to-code-components/SKILL.md",
+  "original_sha256": "ee07e8ca1a1b84a1bdd9b97c326f67d67a0aa85735c70305775ef48fbb8de93d",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

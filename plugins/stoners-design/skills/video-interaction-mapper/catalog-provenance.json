@@ -1,0 +1,13 @@
+{
+  "catalog_key": "figma/video-interaction-mapper",
+  "catalog_url": "https://www.ui-skills.com/skills/figma/video-interaction-mapper",
+  "source_url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/workflow-skills/video-interaction-mapper/SKILL.md",
+  "original_sha256": "aa32df853ec3c7a33f170dc6261bb207d3f07c58b40b855d72d2f6caf1eae0ab",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

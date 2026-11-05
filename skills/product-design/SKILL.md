@@ -7,17 +7,17 @@ metadata:
   date_added: '2026-03-06'
   author: renat
   tags:
-    - design
-    - ux
-    - design-systems
-    - accessibility
-    - figma
+  - design
+  - ux
+  - design-systems
+  - accessibility
+  - figma
   tools:
-    - claude-code
-    - antigravity
-    - cursor
-    - gemini-cli
-    - codex-cli
+  - claude-code
+  - antigravity
+  - cursor
+  - gemini-cli
+  - codex-cli
 ---
 
 # PRODUCT DESIGN — Nivel Apple
@@ -374,3 +374,7 @@ Use for perceived waiting, ethical engagement, and observation-based design expl
 ## Pablo Stanley course fieldnotes
 
 Use for choosing a design activity based on uncertainty and translating course principles into task-specific checks. Read [the course fieldnotes](references/pablo-stanley-course-fieldnotes.md). The reference includes all lesson text, full video narration, sampled demonstrations, and PDF review. Review coverage and evidence limits are explicit in the reference.
+
+## Saved design resource library
+
+For task-relevant references, complementary skills and the UI Skills catalog MCP, read [the design resource library](../design-resource-library/SKILL.md). Select only resources that help the current task, preserve the project guidelines, and apply its visual-hygiene checks to the rendered result.

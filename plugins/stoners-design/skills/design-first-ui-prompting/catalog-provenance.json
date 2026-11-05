@@ -1,0 +1,13 @@
+{
+  "catalog_key": "MengTo/design-first-ui-prompting",
+  "catalog_url": "https://www.ui-skills.com/skills/MengTo/design-first-ui-prompting",
+  "source_url": "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/ui/design-first-ui-prompting/SKILL.md",
+  "original_sha256": "5e3d4db0eb0ea983f2bedb90f28f358901c292388a7889e2f66ac133ceff743c",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

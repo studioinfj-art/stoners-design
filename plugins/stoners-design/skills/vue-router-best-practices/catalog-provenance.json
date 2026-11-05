@@ -1,0 +1,13 @@
+{
+  "catalog_key": "vuejs-ai/vue-router-best-practices",
+  "catalog_url": "https://www.ui-skills.com/skills/vuejs-ai/vue-router-best-practices",
+  "source_url": "https://raw.githubusercontent.com/vuejs-ai/skills/main/skills/vue-router-best-practices/SKILL.md",
+  "original_sha256": "33889faf631e80bf112a096dfe3e76029447f05f99d6d5c0aea2daddff186d7c",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

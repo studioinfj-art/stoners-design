@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Leonxlnx/brutalist-skill",
+  "catalog_url": "https://www.ui-skills.com/skills/Leonxlnx/brutalist-skill",
+  "source_url": "https://github.com/Leonxlnx/taste-skill-classics/tree/main/skills/brutalist-skill",
+  "original_sha256": "8b96e9a6fedd905066f6acd3fdbf157dd5510074fbefde331e26a7132fe1b99b",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

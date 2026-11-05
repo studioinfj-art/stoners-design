@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: Create distinctive, production-grade frontend interfaces with high design quality. Use when building or refining web components, pages, or apps (HTML/CSS/JS/React) with bold aesthetics, purposeful layouts, motion, and accessibility. Avoid generic AI-looking output.
+description: "Create distinctive, production-grade frontend interfaces with high design quality. Use when building or refining web components, pages, or apps (HTML/CSS/JS/React) with bold aesthetics, purposeful layouts, motion, and accessibility. Avoid generic AI-looking output."
 ---
 
 # Frontend Design
@@ -48,3 +48,7 @@ Build memorable, functional interfaces with a clear aesthetic direction (no gene
 
 ## Assets
 - `assets/vanilla-starter/`: Ready-to-run vanilla HTML/CSS/JS concept (avant studio theme) with gradients, grain, staggered reveals, skip link, and accessible structure. Copy and retheme by updating CSS variables, fonts, and content.
+
+## Saved design resource library
+
+For task-relevant references, complementary skills and the UI Skills catalog MCP, read [the design resource library](../design-resource-library/SKILL.md). Select only resources that help the current task, preserve the project guidelines, and apply its visual-hygiene checks to the rendered result.

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "petergyang/no-ai-slop",
+  "catalog_url": "https://www.ui-skills.com/skills/petergyang/no-ai-slop",
+  "source_url": "https://raw.githubusercontent.com/petergyang/no-ai-slop/main/skills/no-ai-slop/SKILL.md",
+  "original_sha256": "992b365f51a2f62cf4c1c5ed22049a9ee551dfea677550c1a72b371c0ceadd62",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

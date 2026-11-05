@@ -1,6 +1,6 @@
 ---
 name: founding-product-designer
-description: Product design strategy and critique skill for founder-level product thinking, data-driven UX, and early-stage product decisions. Use when Codex is asked to act as a product designer, founding designer, design partner, UX/product strategist, or to critique, design, improve, or explain product flows, apps, dashboards, onboarding, activation, retention, monetization, user research, metrics, experiments, PRDs, product briefs, wireframes, prototypes, case studies, portfolio narratives, or design recommendations grounded in evidence.
+description: "Product design strategy and critique skill for founder-level product thinking, data-driven UX, and early-stage product decisions. Use when Codex is asked to act as a product designer, founding designer, design partner, UX/product strategist, or to critique, design, improve, or explain product flows, apps, dashboards, onboarding, activation, retention, monetization, user research, metrics, experiments, PRDs, product briefs, wireframes, prototypes, case studies, portfolio narratives, or design recommendations grounded in evidence."
 ---
 
 # Founding Product Designer

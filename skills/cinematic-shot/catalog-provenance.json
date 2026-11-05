@@ -1,0 +1,13 @@
+{
+  "catalog_key": "1weiho/cinematic-shot",
+  "catalog_url": "https://www.ui-skills.com/skills/1weiho/cinematic-shot",
+  "source_url": "https://raw.githubusercontent.com/1weiho/cinematic-shot/main/skills/cinematic-shot/SKILL.md",
+  "original_sha256": "061794211a56b5e50e7abc1a55a21f26a99eb10ed32e3aa55e06e92829deecf2",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

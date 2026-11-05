@@ -1,0 +1,13 @@
+{
+  "catalog_key": "figma/figma-generate-design",
+  "catalog_url": "https://www.ui-skills.com/skills/figma/figma-generate-design",
+  "source_url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills/figma-generate-design/SKILL.md",
+  "original_sha256": "7ff12c40fa7cb4b39dd4207458f82b0082c75c90df152c16166e8d4db5b8c8d6",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

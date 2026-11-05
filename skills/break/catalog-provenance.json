@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jakubkrehel/break",
+  "catalog_url": "https://www.ui-skills.com/skills/jakubkrehel/break",
+  "source_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/break/SKILL.md",
+  "original_sha256": "6b231897f10477fe2a9d335b457e53c670b07a8291a08b5d8dad3981b658b9d0",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

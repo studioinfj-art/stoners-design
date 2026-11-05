@@ -1,6 +1,6 @@
 ---
 name: top-designers-skill
-description: Apply researched approaches from Matt D. Smith, Paula Scher and Jony Ive when designing or reviewing product UI, design systems, typography, logos, visual identities and complete product experiences. Choose the relevant designer by the project problem and translate principles into concrete decisions, prototypes and checks. Use for substantive design work or an explicit Top Designer's Skill request, not unrelated coding or routine text edits.
+description: "Apply researched approaches from Matt D. Smith, Paula Scher and Jony Ive when designing or reviewing product UI, design systems, typography, logos, visual identities and complete product experiences. Choose the relevant designer by the project problem and translate principles into concrete decisions, prototypes and checks. Use for substantive design work or an explicit Top Designer's Skill request, not unrelated coding or routine text edits."
 ---
 
 # Top Designer's Skill

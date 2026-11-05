@@ -1,0 +1,13 @@
+{
+  "catalog_key": "iart-ai/page-transition-animation",
+  "catalog_url": "https://www.ui-skills.com/skills/iart-ai/page-transition-animation",
+  "source_url": "https://raw.githubusercontent.com/iart-ai/web-animation-skills/main/skills/page-transition-animation/SKILL.md",
+  "original_sha256": "959302338dc2825214a1c90ece46b9db4b590e32397f985f65d02ad3e91e3414",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

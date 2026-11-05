@@ -1,0 +1,13 @@
+{
+  "catalog_key": "danny/explore-design",
+  "catalog_url": "https://www.ui-skills.com/skills/danny/explore-design",
+  "source_url": "https://www.danny.md/skills/explore-design/raw",
+  "original_sha256": "204e645233ac6d5adb1f477aff96b6e4f8e2f8abe31def18ecfdac00e3357d70",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

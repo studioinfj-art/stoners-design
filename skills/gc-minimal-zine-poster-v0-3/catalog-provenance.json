@@ -1,0 +1,13 @@
+{
+  "catalog_key": "LiamGvchi/gc-minimal-zine-poster-v0-1",
+  "catalog_url": "https://www.ui-skills.com/skills/LiamGvchi/gc-minimal-zine-poster-v0-1",
+  "source_url": "https://raw.githubusercontent.com/LiamGvchi/gc-minimal-zine-poster/main/SKILL.md",
+  "original_sha256": "89c7dc90c9aa80ba020c55e54b7de2fa2b49b49d20c240b150cd79ebea59775d",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

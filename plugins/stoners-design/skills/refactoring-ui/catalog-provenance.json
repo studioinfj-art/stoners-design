@@ -1,0 +1,13 @@
+{
+  "catalog_key": "s0xDk/refactoring-ui",
+  "catalog_url": "https://www.ui-skills.com/skills/s0xDk/refactoring-ui",
+  "source_url": "https://raw.githubusercontent.com/s0xDk/refactoring-ui-skill/main/SKILL.md",
+  "original_sha256": "2e3a4aa0b5d5fc35d7c81ca1120564a229a0ad323d21e44b4b6a3d77614446c1",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

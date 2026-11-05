@@ -1,6 +1,6 @@
 ---
 name: product-portfolio
-description: Build, audit, rewrite, and package product design portfolios that get hiring-manager attention. Use when Codex needs to help with UX/product design portfolio strategy, homepage positioning, case-study selection, case-study storytelling, NDA-safe portfolio content, student or side-project framing, portfolio quick checks, 7-day portfolio draft plans, or interview-focused portfolio reviews.
+description: "Build, audit, rewrite, and package product design portfolios that get hiring-manager attention. Use when Codex needs to help with UX/product design portfolio strategy, homepage positioning, case-study selection, case-study storytelling, NDA-safe portfolio content, student or side-project framing, portfolio quick checks, 7-day portfolio draft plans, or interview-focused portfolio reviews."
 ---
 
 # Product Portfolio

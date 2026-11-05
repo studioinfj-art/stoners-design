@@ -1,0 +1,13 @@
+{
+  "catalog_key": "cloudai-x/threejs-textures",
+  "catalog_url": "https://www.ui-skills.com/skills/cloudai-x/threejs-textures",
+  "source_url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-textures/SKILL.md",
+  "original_sha256": "43b4fde95cf9fe42b05f38fe6a6c6d5f36eb062cb15b3fd21a0eed376a5d1d9b",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

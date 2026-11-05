@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Vincentwei1021/video-shotcraft",
+  "catalog_url": "https://www.ui-skills.com/skills/Vincentwei1021/video-shotcraft",
+  "source_url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/main/SKILL.md",
+  "original_sha256": "a94f87f093d07c96ddf3245d442acece7ceb6c544035855c63e26a216a068820",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

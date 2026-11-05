@@ -1,0 +1,13 @@
+{
+  "catalog_key": "emilkowalski/find-animation-opportunities",
+  "catalog_url": "https://www.ui-skills.com/skills/emilkowalski/find-animation-opportunities",
+  "source_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/find-animation-opportunities/SKILL.md",
+  "original_sha256": "d52a377819b84a71930f0c822cfe2849f40301605a2d5c7eccbfa3b257700df2",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

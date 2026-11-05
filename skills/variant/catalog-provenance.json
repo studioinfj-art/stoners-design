@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jakubkrehel/variant",
+  "catalog_url": "https://www.ui-skills.com/skills/jakubkrehel/variant",
+  "source_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/variant/SKILL.md",
+  "original_sha256": "2d8eef43768e01d7fcec5ec2fd56dcfc453904b31a23fe8ea53170eb828d24ea",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

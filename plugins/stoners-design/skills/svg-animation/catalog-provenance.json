@@ -1,0 +1,13 @@
+{
+  "catalog_key": "iart-ai/svg-animation",
+  "catalog_url": "https://www.ui-skills.com/skills/iart-ai/svg-animation",
+  "source_url": "https://raw.githubusercontent.com/iart-ai/web-animation-skills/main/skills/svg-animation/SKILL.md",
+  "original_sha256": "90e37f8f3d8c662515952de7a50c9130f5695d1a0cae1501115bd5d253c712c4",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

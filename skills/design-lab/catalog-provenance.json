@@ -1,0 +1,13 @@
+{
+  "catalog_key": "0xdesign/design-lab",
+  "catalog_url": "https://www.ui-skills.com/skills/0xdesign/design-lab",
+  "source_url": "https://raw.githubusercontent.com/0xdesign/design-plugin/main/design-and-refine/skills/design-lab/SKILL.md",
+  "original_sha256": "965e5a4d95679aaa36464f429e059fa097549d0491ef672b163c1460a72f2510",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

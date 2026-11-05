@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jakubkrehel/better-interface",
+  "catalog_url": "https://www.ui-skills.com/skills/jakubkrehel/better-interface",
+  "source_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-interface/SKILL.md",
+  "original_sha256": "23416fef4d08e0417927b6eb6763b7b08ed832451abfb9e26ea699262a28abcb",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/modern-css-html",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/modern-css-html",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/modern-css-html/SKILL.md",
+  "original_sha256": "a7374995aeb7796f5eae0af6461fb406f0f2f9db5085c2e7faeaac562a1f7ab8",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jakubkrehel/explain-interface",
+  "catalog_url": "https://www.ui-skills.com/skills/jakubkrehel/explain-interface",
+  "source_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/explain-interface/SKILL.md",
+  "original_sha256": "6795aff9a133b94c6398a95b5c8958a2eaccade5db18f58e752bc02460a356e0",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "AminBlg/simple-english",
+  "catalog_url": "https://www.ui-skills.com/skills/AminBlg/simple-english",
+  "source_url": "https://raw.githubusercontent.com/AminBlg/SimpleEnglish/main/skills/simple-english/SKILL.md",
+  "original_sha256": "2f25072b7edd707d525d597b388f473b46baad100a3232e13f60e30b0fcc4a82",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

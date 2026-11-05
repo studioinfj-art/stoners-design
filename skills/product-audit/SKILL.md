@@ -1,6 +1,6 @@
 ---
 name: product-audit
-description: Product Audit skill for reviewing PRDs, product briefs, feature specs, wireframes, flows, or product proposals against a 17-question product audit framework. Use when Codex needs to check whether a PRD answers core product, user, UX, retention, monetization, and positioning questions; rewrite those questions in simple feature-specific language; identify missing answers; and suggest engagement and monetization improvements using founding-product-designer style product judgment.
+description: "Product Audit skill for reviewing PRDs, product briefs, feature specs, wireframes, flows, or product proposals against a 17-question product audit framework. Use when Codex needs to check whether a PRD answers core product, user, UX, retention, monetization, and positioning questions; rewrite those questions in simple feature-specific language; identify missing answers; and suggest engagement and monetization improvements using founding-product-designer style product judgment."
 ---
 
 # Product Audit

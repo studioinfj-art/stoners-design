@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SKILLS_ROOT = path.join(ROOT, "skills");
-export const SERVER_INFO = { name: "stoners-design", version: "0.5.0" };
+export const SERVER_INFO = { name: "stoners-design", version: "0.6.0" };
 
 function parseFrontmatter(markdown, fallbackName) {
   const match = markdown.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);

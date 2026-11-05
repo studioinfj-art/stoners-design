@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jakubkrehel/better-colors",
+  "catalog_url": "https://www.ui-skills.com/skills/jakubkrehel/better-colors",
+  "source_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-colors/SKILL.md",
+  "original_sha256": "e74f1c413a4094dc2a73fb0baa0da2241465e01d593b0257ba995500df9b0068",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

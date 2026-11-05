@@ -1,0 +1,13 @@
+{
+  "catalog_key": "edenspiekermann/apply-design-system",
+  "catalog_url": "https://www.ui-skills.com/skills/edenspiekermann/apply-design-system",
+  "source_url": "https://raw.githubusercontent.com/edenspiekermann/Skills/main/skills/apply-design-system/SKILL.md",
+  "original_sha256": "9dd64e9049586d93eff5dfc2f1f11fbe0c3cbe8013bfa93d9b02a842a6af4ec4",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

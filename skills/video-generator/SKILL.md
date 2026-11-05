@@ -1,6 +1,6 @@
 ---
 name: video-generator
-description: AI video production workflow using Remotion. Use when creating videos, short films, commercials, product demos, social media videos, animated explainers, promotional videos, or any programmatic motion graphics content. Produces polished motion graphics rather than slideshow-style decks.
+description: "AI video production workflow using Remotion. Use when creating videos, short films, commercials, product demos, social media videos, animated explainers, promotional videos, or any programmatic motion graphics content. Produces polished motion graphics rather than slideshow-style decks."
 ---
 
 # Video Generator
@@ -27,7 +27,7 @@ Always follow this sequence unless the user explicitly narrows the request:
 Use the helper when starting a new project:
 
 ```bash
-bash <path-to-video-generator>/scripts/remotion.sh init <project-name>
+bash ~/.codex/skills/video-generator/scripts/remotion.sh init <project-name>
 ```
 
 Create projects under the current workspace's `output/` directory:
@@ -62,7 +62,7 @@ npm run dev
 Expose the preview:
 
 ```bash
-bash <path-to-video-generator>/scripts/tunnel.sh start 3000
+bash ~/.codex/skills/video-generator/scripts/tunnel.sh start 3000
 ```
 
 Send the user the local Studio URL and the public tunnel URL when available. If Cloudflare is unavailable, state that the local preview is running and what dependency is missing for a public URL.
@@ -72,7 +72,7 @@ Send the user the local Studio URL and the public tunnel URL when available. If 
 When featuring a product, company, or website, run Firecrawl before designing:
 
 ```bash
-bash <path-to-video-generator>/scripts/firecrawl.sh "https://example.com"
+bash ~/.codex/skills/video-generator/scripts/firecrawl.sh "https://example.com"
 ```
 
 The script expects `FIRECRAWL_API_KEY` in the shell environment or a `.env` file in the current workspace. Use returned brand name, tagline, headline, description, features, logo, favicon, primary colors, CTA text, social links, screenshot, and OG image as design inputs.
@@ -153,7 +153,7 @@ For detailed Remotion patterns, read `references/composition-patterns.md`. For r
 Before sending a preview, inspect the running Studio or render a still:
 
 ```bash
-bash <path-to-video-generator>/scripts/remotion.sh still output/<project-name> <CompositionName> out/still.png --frame 45
+bash ~/.codex/skills/video-generator/scripts/remotion.sh still output/<project-name> <CompositionName> out/still.png --frame 45
 ```
 
 Check:

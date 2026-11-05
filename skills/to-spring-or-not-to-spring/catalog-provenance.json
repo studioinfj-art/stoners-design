@@ -1,0 +1,13 @@
+{
+  "catalog_key": "raphaelsalaja/to-spring-or-not-to-spring",
+  "catalog_url": "https://www.ui-skills.com/skills/raphaelsalaja/to-spring-or-not-to-spring",
+  "source_url": "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/to-spring-or-not-to-spring/SKILL.md",
+  "original_sha256": "388c3d6651149ff63db2eea292d9b90f1f6f3bc2ab2ff71accc9583af8d56e3b",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

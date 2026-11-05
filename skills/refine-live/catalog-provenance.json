@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Jakubantalik/refine-live",
+  "catalog_url": "https://www.ui-skills.com/skills/Jakubantalik/refine-live",
+  "source_url": "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/refine/.agents/skills/refine-live/SKILL.md",
+  "original_sha256": "967c01d29dad8395d48948b66c6d71354312dee397db5d524a2f6da455b15969",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

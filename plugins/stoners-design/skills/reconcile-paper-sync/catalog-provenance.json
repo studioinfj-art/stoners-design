@@ -1,0 +1,13 @@
+{
+  "catalog_key": "millionco/reconcile-paper-sync",
+  "catalog_url": "https://www.ui-skills.com/skills/millionco/reconcile-paper-sync",
+  "source_url": "https://raw.githubusercontent.com/millionco/skills/main/skills/reconcile-paper-sync/SKILL.md",
+  "original_sha256": "268da514450dc76a8205fa4dac24362dc84eae3921dfd2b8f7b19ebb805d4e82",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

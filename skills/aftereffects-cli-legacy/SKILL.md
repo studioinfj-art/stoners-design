@@ -1,6 +1,6 @@
 ---
 name: aftereffects-cli-legacy
-description: Command-by-command After Effects editing via ae-cli. Best for surgical edits on existing human-made scenes (especially partial expression/property changes) and for debugging.
+description: "Command-by-command After Effects editing via ae-cli. Best for surgical edits on existing human-made scenes (especially partial expression/property changes) and for debugging."
 ---
 
 # aftereffects-cli-legacy

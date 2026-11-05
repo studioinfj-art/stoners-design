@@ -1,0 +1,13 @@
+{
+  "catalog_key": "remix-run/react-router-data-mode",
+  "catalog_url": "https://www.ui-skills.com/skills/remix-run/react-router-data-mode",
+  "source_url": "https://raw.githubusercontent.com/remix-run/agent-skills/main/skills/react-router-data-mode/SKILL.md",
+  "original_sha256": "b65204814690fda386b4b0d263a5a9ab51515033436bb8ac9cd6a78d79a7b569",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

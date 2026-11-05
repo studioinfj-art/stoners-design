@@ -1,0 +1,13 @@
+{
+  "catalog_key": "emilkowalski/animate-expo",
+  "catalog_url": "https://www.ui-skills.com/skills/emilkowalski/animate-expo",
+  "source_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animate-expo/SKILL.md",
+  "original_sha256": "9a01a91701e6563c67677dde6b66ab30f066a5341d42c21a90ba51d99679274a",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "antfu/antfu-design",
+  "catalog_url": "https://www.ui-skills.com/skills/antfu/antfu-design",
+  "source_url": "https://raw.githubusercontent.com/antfu/design/main/skills/antfu-design/SKILL.md",
+  "original_sha256": "0999524c0f945b71920c2c3cc47c6b0218b175db53838db44fd6993a51ecfbc5",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

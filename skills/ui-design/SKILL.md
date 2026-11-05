@@ -1,6 +1,6 @@
 ---
 name: ui-design
-description: Create distinctive, production-grade frontend interfaces directly in code with a strong visual point of view. Use when Codex is asked to design or redesign a page, screen, flow, or component; improve UI quality; or ship polished frontend experiences that must feel intentional and non-generic. Default to Next.js unless the user specifies another framework, and use targeted 21st.dev inspiration with screenshot capture only for specific components that need references.
+description: "Create distinctive, production-grade frontend interfaces directly in code with a strong visual point of view. Use when Codex is asked to design or redesign a page, screen, flow, or component; improve UI quality; or ship polished frontend experiences that must feel intentional and non-generic. Default to Next.js unless the user specifies another framework, and use targeted 21st.dev inspiration with screenshot capture only for specific components that need references."
 ---
 
 # UI Design
@@ -143,3 +143,7 @@ Use for optimistic updates, type selection, non-color cues, and responsive behav
 ## Pablo Stanley course fieldnotes
 
 Use for typography calibration, readable text on changing images, restrained brand color, and comparing compositions. Read [the course fieldnotes](references/pablo-stanley-course-fieldnotes.md). The reference includes all lesson text, full video narration, sampled demonstrations, and PDF review. Review coverage and evidence limits are explicit in the reference.
+
+## Saved design resource library
+
+For task-relevant references, complementary skills and the UI Skills catalog MCP, read [the design resource library](../design-resource-library/SKILL.md). Select only resources that help the current task, preserve the project guidelines, and apply its visual-hygiene checks to the rendered result.

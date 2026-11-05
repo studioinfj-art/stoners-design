@@ -1,0 +1,13 @@
+{
+  "catalog_key": "heygen-com/figma",
+  "catalog_url": "https://www.ui-skills.com/skills/heygen-com/figma",
+  "source_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/figma/SKILL.md",
+  "original_sha256": "d9537758a88bf3cbfc5699167742e437a6791c57c0180556c930ec6c3aae0ab6",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

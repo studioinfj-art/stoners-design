@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/fluid-design",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/fluid-design",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/fluid-design/SKILL.md",
+  "original_sha256": "7b553eba21cc930436c38180b8e5c9661867be2733251b1b9accfe622055d281",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

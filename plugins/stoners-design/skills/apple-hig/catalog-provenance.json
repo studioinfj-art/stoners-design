@@ -1,0 +1,13 @@
+{
+  "catalog_key": "justinwetch/apple-hig",
+  "catalog_url": "https://www.ui-skills.com/skills/justinwetch/apple-hig",
+  "source_url": "https://raw.githubusercontent.com/justinwetch/HIGAgentSkills/main/SKILL.md",
+  "original_sha256": "f31e8fa24d9d22121db4406ef05c36e53f40d7249587afc559db5016eaefd82d",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

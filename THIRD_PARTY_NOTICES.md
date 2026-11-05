@@ -26,3 +26,9 @@ Several skills were created locally by Ashish Ranjan from design briefs, origina
 The large copied Microsoft Design page-media and font archive has intentionally been excluded from this public build. The Microsoft Design workflow keeps source attribution and may link to the original article, but this package does not redistribute that media bundle.
 
 Before public marketplace submission, the owner should confirm redistribution permission for any skill listed above without an explicit license. Technical compatibility does not itself grant redistribution rights.
+
+## November 2026 source index
+
+The expanded collection includes public UI Skills catalogue imports and design-related plugin instruction exports. `skill-catalog.json` records each imported folder's source identifier and upstream URL when present. Per-skill `catalog-provenance.json`, licence files and original attributions are preserved. Catalogue provenance is not a new licence grant; upstream terms continue to govern those files. The large Microsoft Design source-page media/font bundle remains excluded, as in the previous public build.
+
+Skills copied from Figma, Designly, Adobe, Mobbin, HeyGen, Higgsfield, Sites, Vixnode and other plugin packages retain their original terms and tool requirements. Their availability as local instructions does not transfer service access or imply endorsement.

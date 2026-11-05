@@ -1,0 +1,13 @@
+{
+  "catalog_key": "MengTo/animation-systems",
+  "catalog_url": "https://www.ui-skills.com/skills/MengTo/animation-systems",
+  "source_url": "https://raw.githubusercontent.com/MengTo/Skills/main/agent-skills/web-design/animation-systems/SKILL.md",
+  "original_sha256": "ae1e51b8eede6f4d05fda5388f61bbc1d29ea88b7a5d7a488c3ecfed5f18e262",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

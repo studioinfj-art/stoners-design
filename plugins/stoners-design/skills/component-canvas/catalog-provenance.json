@@ -1,0 +1,13 @@
+{
+  "catalog_key": "ibelick/component-canvas",
+  "catalog_url": "https://www.ui-skills.com/skills/ibelick/component-canvas",
+  "source_url": "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/component-canvas/SKILL.md",
+  "original_sha256": "ef2d4b55a2ab83b5e00f0e7f13d7e5efd84a2743dac701d1854fafd9d09418ea",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

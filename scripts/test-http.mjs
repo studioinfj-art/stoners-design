@@ -1,4 +1,6 @@
 import handler from "../api/mcp.mjs";
+import { readFile } from "node:fs/promises";
+const expected = JSON.parse(await readFile(new URL("../skill-catalog.json", import.meta.url), "utf8"));
 
 function createResponse() {
   return {
@@ -37,6 +39,10 @@ const called = await post({
   params: { name: "list_design_skills", arguments: {} }
 });
 const catalog = JSON.parse(called.result?.content?.[0]?.text ?? "{}");
-if (catalog.count !== 63) throw new Error(`Expected 63 skills, got ${catalog.count}`);
+if (catalog.count !== expected.count) throw new Error(`Expected ${expected.count} skills, got ${catalog.count}`);
 
-console.log("Remote MCP transport passed initialize, tools/list, and tools/call checks.");
+const skill = await post({ jsonrpc: "2.0", id: 4, method: "tools/call", params: { name: "get_design_skill", arguments: { name: "better-ui" } } });
+if (!skill.result?.content?.[0]?.text.includes("name: better-ui")) throw new Error("New skill retrieval failed");
+const supporting = await post({ jsonrpc: "2.0", id: 5, method: "tools/call", params: { name: "get_design_skill_file", arguments: { name: "better-ui", path: "surfaces.md" } } });
+if (!supporting.result?.content?.[0]?.text) throw new Error("Supporting reference retrieval failed");
+console.log(`HTTP MCP passed initialization, listing ${expected.count} skills, and new skill/reference retrieval.`);

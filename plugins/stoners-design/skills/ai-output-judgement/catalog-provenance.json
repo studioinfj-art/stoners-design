@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/ai-output-judgement",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/ai-output-judgement",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/ai-output-judgement/SKILL.md",
+  "original_sha256": "3fda54971b1c8a1d95bfecfde686eacb98b8b106943b9e0d64b8de13f96cd8ae",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

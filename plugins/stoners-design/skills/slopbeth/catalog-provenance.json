@@ -1,0 +1,13 @@
+{
+  "catalog_key": "ehmo/slopbeth",
+  "catalog_url": "https://www.ui-skills.com/skills/ehmo/slopbeth",
+  "source_url": "https://raw.githubusercontent.com/ehmo/slopkit/main/plugins/slopbeth/skills/slopbeth/SKILL.md",
+  "original_sha256": "dfb2d461b8c4e73036f3bdb58893ae56f353f4767eb9ed30e637b47197091166",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

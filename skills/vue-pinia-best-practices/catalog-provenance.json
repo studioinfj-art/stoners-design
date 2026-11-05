@@ -1,0 +1,13 @@
+{
+  "catalog_key": "vuejs-ai/vue-pinia-best-practices",
+  "catalog_url": "https://www.ui-skills.com/skills/vuejs-ai/vue-pinia-best-practices",
+  "source_url": "https://raw.githubusercontent.com/vuejs-ai/skills/main/skills/vue-pinia-best-practices/SKILL.md",
+  "original_sha256": "70c5fae1e97d1df1d7a1207ad1df606d0c7375855f0c1cb0c9c94351931ab862",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

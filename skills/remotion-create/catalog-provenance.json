@@ -1,0 +1,13 @@
+{
+  "catalog_key": "remotion-dev/remotion-create",
+  "catalog_url": "https://www.ui-skills.com/skills/remotion-dev/remotion-create",
+  "source_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-create/SKILL.md",
+  "original_sha256": "db5b956b0308ecf6a5a96357ad9f3d88692473053fbdd4e4f1e2beeed79dc6a6",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,15 +1,10 @@
 ---
 name: motion-design
-description: >
-  Applies motion design principles to create emotionally-driven, technically sound animations and transitions.
-  Provides timing, easing, choreography, and Disney animation principles adapted for UI.
-  Use when creating animations, transitions, micro-interactions, loading states, page transitions,
-  scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring,
-  or any animation system.
+description: "Applies motion design principles to create emotionally-driven, technically sound animations and transitions. Provides timing, easing, choreography, and Disney animation principles adapted for UI. Use when creating animations, transitions, micro-interactions, loading states, page transitions, scroll-triggered effects, or any motion work. Works with CSS, Framer Motion, GSAP, Lottie, Spring, or any animation system.\n"
 license: MIT
 metadata:
   author: LottieFiles
-  version: "1.0.0"
+  version: 1.0.0
 ---
 
 # Motion Design Skill
@@ -313,3 +308,7 @@ Select ONE archetype per project. Apply consistently.
 - [state-feedback.md](patterns/state-feedback.md) — Success, error, loading, hover
 - [ambient-continuous.md](patterns/ambient-continuous.md) — Looping, breathing, parallax
 - [multi-element.md](patterns/multi-element.md) — Stagger + choreography recipes
+
+## Saved design resource library
+
+For task-relevant references, complementary skills and the UI Skills catalog MCP, read [the design resource library](../design-resource-library/SKILL.md). Select only resources that help the current task, preserve the project guidelines, and apply its visual-hygiene checks to the rendered result.

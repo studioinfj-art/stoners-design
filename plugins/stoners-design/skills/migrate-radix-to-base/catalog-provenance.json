@@ -1,0 +1,13 @@
+{
+  "catalog_key": "shadcn-ui/migrate-radix-to-base",
+  "catalog_url": "https://www.ui-skills.com/skills/shadcn-ui/migrate-radix-to-base",
+  "source_url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/skills/migrate-radix-to-base/SKILL.md",
+  "original_sha256": "64c879f6f1eab0decc306ca52ad32d41327c05c4d2fb7e708335e956c61dadf8",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

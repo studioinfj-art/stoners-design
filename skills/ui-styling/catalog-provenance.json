@@ -1,0 +1,13 @@
+{
+  "catalog_key": "nextlevelbuilder/ui-styling",
+  "catalog_url": "https://www.ui-skills.com/skills/nextlevelbuilder/ui-styling",
+  "source_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/ui-styling/SKILL.md",
+  "original_sha256": "625e302c60ee8f2e22d56cbe638c4a739e2657f566dae42689503ad517c30f1e",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

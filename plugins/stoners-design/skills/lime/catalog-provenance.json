@@ -1,0 +1,13 @@
+{
+  "catalog_key": "arla6ka/lime",
+  "catalog_url": "https://www.ui-skills.com/skills/arla6ka/lime",
+  "source_url": "https://raw.githubusercontent.com/arla6ka/skills/main/systems/lime/SKILL.md",
+  "original_sha256": "d8c84f4cee2558e72d2c7f9b83341cbc8091274709107d8ae05eabacbb7f5a98",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

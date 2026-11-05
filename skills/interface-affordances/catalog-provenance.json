@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/interface-affordances",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/interface-affordances",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/interface-affordances/SKILL.md",
+  "original_sha256": "3459f139a129ce99804258ebdd5a9511ad18983041b5fb9aba5c9e63d5cb5c56",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

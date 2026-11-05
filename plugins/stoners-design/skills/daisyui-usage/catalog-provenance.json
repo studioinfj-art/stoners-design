@@ -1,0 +1,13 @@
+{
+  "catalog_key": "saadeghi/daisyui-usage",
+  "catalog_url": "https://www.ui-skills.com/skills/saadeghi/daisyui-usage",
+  "source_url": "https://raw.githubusercontent.com/saadeghi/daisyui/master/skills/daisyui/usage/SKILL.md",
+  "original_sha256": "9a0cb9e36d263c67c0442cbd2bf3c2fcc36d327d9fac6bbf883615f402b7cca9",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

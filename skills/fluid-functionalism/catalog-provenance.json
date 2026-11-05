@@ -1,0 +1,13 @@
+{
+  "catalog_key": "mickadesign/fluid-functionalism",
+  "catalog_url": "https://www.ui-skills.com/skills/mickadesign/fluid-functionalism",
+  "source_url": "https://raw.githubusercontent.com/mickadesign/fluid-functionalism/main/skills/fluid-functionalism/SKILL.md",
+  "original_sha256": "b31b72e0a31e1dcd4d6ce68368e5dedfc2b083b7fc5ac8676e12228fe47e57cb",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

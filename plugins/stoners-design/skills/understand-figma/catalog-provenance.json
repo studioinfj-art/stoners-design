@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Egonex-AI/understand-figma",
+  "catalog_url": "https://www.ui-skills.com/skills/Egonex-AI/understand-figma",
+  "source_url": "https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/understand-anything-plugin/skills/understand-figma/SKILL.md",
+  "original_sha256": "b8f76ffb75250a265d609d597c218d1884e220618065240748f2256ef10c475d",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

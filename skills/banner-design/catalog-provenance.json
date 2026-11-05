@@ -1,0 +1,13 @@
+{
+  "catalog_key": "nextlevelbuilder/banner-design",
+  "catalog_url": "https://www.ui-skills.com/skills/nextlevelbuilder/banner-design",
+  "source_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/banner-design/SKILL.md",
+  "original_sha256": "ccb89ddc848f60bfe630cb19dfe3e062df94a029467a9b15259f2761019ac5c4",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

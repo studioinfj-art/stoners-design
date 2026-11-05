@@ -1,0 +1,13 @@
+{
+  "catalog_key": "iart-ai/accessible-animation",
+  "catalog_url": "https://www.ui-skills.com/skills/iart-ai/accessible-animation",
+  "source_url": "https://raw.githubusercontent.com/iart-ai/web-animation-skills/main/skills/accessible-animation/SKILL.md",
+  "original_sha256": "29d5fec1be9fa5e978738c313678974f61c06443e02ffce1bdc20434dfb0a767",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

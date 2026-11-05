@@ -1,0 +1,6 @@
+interface:
+  display_name: "Visual Design & Art Direction"
+  short_description: "Art direction, visual styles, and rigorous design critique"
+  default_prompt: "Use $visual-design to create a coherent visual direction and audit the finished design."
+policy:
+  allow_implicit_invocation: true

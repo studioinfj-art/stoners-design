@@ -1,0 +1,13 @@
+{
+  "catalog_key": "PrototyperAI/create-component",
+  "catalog_url": "https://www.ui-skills.com/skills/PrototyperAI/create-component",
+  "source_url": "https://raw.githubusercontent.com/PrototyperAI/prototyper-ui/main/apps/docs/skill/create-component/SKILL.md",
+  "original_sha256": "895211a7cee8bc2fda9185864826f1c47d31d3bcbde9a81bc92d0a491fc838c9",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

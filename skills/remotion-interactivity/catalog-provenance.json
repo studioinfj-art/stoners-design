@@ -1,0 +1,13 @@
+{
+  "catalog_key": "remotion-dev/remotion-interactivity",
+  "catalog_url": "https://www.ui-skills.com/skills/remotion-dev/remotion-interactivity",
+  "source_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-interactivity/SKILL.md",
+  "original_sha256": "17effa2e5c589391fd113e8c52b6e531f64dd350a069d69286ff1da9d1ccdedf",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

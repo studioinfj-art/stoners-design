@@ -1,0 +1,13 @@
+{
+  "catalog_key": "millionco/paper-flex",
+  "catalog_url": "https://www.ui-skills.com/skills/millionco/paper-flex",
+  "source_url": "https://raw.githubusercontent.com/millionco/skills/main/skills/paper-flex/SKILL.md",
+  "original_sha256": "56c36662c4cce8c4cb8814c629e668633fe9e96e2f29615fdab000daf35b4ade",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "flornkm/smooth-shadow-ring",
+  "catalog_url": "https://www.ui-skills.com/skills/flornkm/smooth-shadow-ring",
+  "source_url": "https://raw.githubusercontent.com/flornkm/shadow-plugin/main/.claude/skills/smooth-shadow-ring/SKILL.md",
+  "original_sha256": "acc6717961c4cc0719b005e86f6d916be486b415efcf769de4ae5a76993e518a",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

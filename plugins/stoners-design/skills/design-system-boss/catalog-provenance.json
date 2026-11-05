@@ -1,0 +1,13 @@
+{
+  "catalog_key": "arla6ka/design-system-boss",
+  "catalog_url": "https://www.ui-skills.com/skills/arla6ka/design-system-boss",
+  "source_url": "https://raw.githubusercontent.com/arla6ka/skills/main/skills/design-system-boss/SKILL.md",
+  "original_sha256": "63b67c76d72a5ebc7f1b294bedb7520e4e235d43475985cd3446d8af707e4a5a",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

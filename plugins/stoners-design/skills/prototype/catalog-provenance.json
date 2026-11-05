@@ -1,0 +1,13 @@
+{
+  "catalog_key": "mattpocock/prototype",
+  "catalog_url": "https://www.ui-skills.com/skills/mattpocock/prototype",
+  "source_url": "https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/prototype/SKILL.md",
+  "original_sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

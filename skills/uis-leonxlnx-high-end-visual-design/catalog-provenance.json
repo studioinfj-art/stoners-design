@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Leonxlnx/soft-skill",
+  "catalog_url": "https://www.ui-skills.com/skills/Leonxlnx/soft-skill",
+  "source_url": "https://github.com/Leonxlnx/taste-skill-classics/tree/main/skills/soft-skill",
+  "original_sha256": "b981812482285acffba3a8d4d762c2af3d3e7b88350cb6816fdbd583e825e973",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

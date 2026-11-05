@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Aboudjem/humanizer",
+  "catalog_url": "https://www.ui-skills.com/skills/Aboudjem/humanizer",
+  "source_url": "https://raw.githubusercontent.com/Aboudjem/humanizer-skill/main/skills/humanizer/SKILL.md",
+  "original_sha256": "71f0825d5ccc3b466d78b1656c71b35332931dc653271e1ab6b04f787299d9c6",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

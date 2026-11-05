@@ -1,0 +1,13 @@
+{
+  "catalog_key": "figma/figma-use-slides",
+  "catalog_url": "https://www.ui-skills.com/skills/figma/figma-use-slides",
+  "source_url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/skills/figma-use-slides/SKILL.md",
+  "original_sha256": "0a69a65e686dcc223581afb409a4d31cf318716e2c65cc9c926839a8737e71a4",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

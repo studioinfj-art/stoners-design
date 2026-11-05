@@ -1,0 +1,13 @@
+{
+  "catalog_key": "arla6ka/quartz",
+  "catalog_url": "https://www.ui-skills.com/skills/arla6ka/quartz",
+  "source_url": "https://raw.githubusercontent.com/arla6ka/skills/main/systems/quartz/SKILL.md",
+  "original_sha256": "03d038fc4b9d37fb5ee02e1a8582594431aa7e4254e8982cec3ce95c9d09eec5",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

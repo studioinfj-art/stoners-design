@@ -1,0 +1,13 @@
+{
+  "catalog_key": "cloudai-x/threejs-materials",
+  "catalog_url": "https://www.ui-skills.com/skills/cloudai-x/threejs-materials",
+  "source_url": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/main/skills/threejs-materials/SKILL.md",
+  "original_sha256": "7d17cefac80196f3dd5068e2042e66244073925d24a55b7ca77534d594c5bc81",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

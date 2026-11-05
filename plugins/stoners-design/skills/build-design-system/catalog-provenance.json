@@ -1,0 +1,13 @@
+{
+  "catalog_key": "arla6ka/build-design-system",
+  "catalog_url": "https://www.ui-skills.com/skills/arla6ka/build-design-system",
+  "source_url": "https://raw.githubusercontent.com/arla6ka/skills/main/skills/build-design-system/SKILL.md",
+  "original_sha256": "7ae774f249aa710b61077001ce86514608ca757cf1d79af1ce03b2bff78bf309",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

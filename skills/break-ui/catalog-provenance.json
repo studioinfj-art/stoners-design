@@ -1,0 +1,13 @@
+{
+  "catalog_key": "emilkowalski/break-ui",
+  "catalog_url": "https://www.ui-skills.com/skills/emilkowalski/break-ui",
+  "source_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/break-ui/SKILL.md",
+  "original_sha256": "e7eec1d70ac56a04255e9c0dbe98084ea3d544cc04aaad34f32c95d6fa9dff5e",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

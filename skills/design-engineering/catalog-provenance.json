@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/design-engineering",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/design-engineering",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/design-engineering/SKILL.md",
+  "original_sha256": "5c232c97d64deadc939b4a37e643ed1eb21922d708f33c4f520711322c9e409d",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

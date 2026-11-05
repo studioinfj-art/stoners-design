@@ -1,0 +1,13 @@
+{
+  "catalog_key": "addyosmani/best-practices",
+  "catalog_url": "https://www.ui-skills.com/skills/addyosmani/best-practices",
+  "source_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/main/skills/best-practices/SKILL.md",
+  "original_sha256": "9d1f10a08cd7a94176ce160ec860dbd3ecfadad75d46546001883f1f907c5c3e",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

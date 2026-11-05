@@ -1,0 +1,13 @@
+{
+  "catalog_key": "firebenders/sync-figma-token",
+  "catalog_url": "https://www.ui-skills.com/skills/firebenders/sync-figma-token",
+  "source_url": "https://raw.githubusercontent.com/firebenders/sync-figma-token-skill/main/skills/sync-figma-token/SKILL.md",
+  "original_sha256": "d608d4ac7c22cc62076cd480e0ae5be3e7334137f5c8edeb57e515826b672fdf",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

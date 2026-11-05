@@ -1,12 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/mcp", "destination": "/api/mcp" }
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
+    }
   ],
   "functions": {
     "api/mcp.mjs": {
       "includeFiles": "skills/**",
-      "maxDuration": 30
+      "maxDuration": 30,
+      "excludeFiles": "{plugins/**,skills/**/*.{mp4,mov,webm,mp3,wav,ogg,png,jpg,jpeg,gif,webp,pdf,woff,woff2,ttf,otf,zip}}"
     }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "iart-ai/micro-interaction",
+  "catalog_url": "https://www.ui-skills.com/skills/iart-ai/micro-interaction",
+  "source_url": "https://raw.githubusercontent.com/iart-ai/web-animation-skills/main/skills/micro-interaction/SKILL.md",
+  "original_sha256": "f8ae0fc6137448bce51f689a13513a0a8742b1cbffa1b9f32ac723b46309e6e0",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

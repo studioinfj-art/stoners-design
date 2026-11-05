@@ -1,0 +1,13 @@
+{
+  "catalog_key": "antfu/pinia",
+  "catalog_url": "https://www.ui-skills.com/skills/antfu/pinia",
+  "source_url": "https://raw.githubusercontent.com/antfu/skills/main/skills/pinia/SKILL.md",
+  "original_sha256": "4efb2e7d17717bd796082a52431b182708b68ce0c7ca6ca067eb5d63a7728ba8",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

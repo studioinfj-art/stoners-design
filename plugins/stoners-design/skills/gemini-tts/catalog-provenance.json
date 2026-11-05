@@ -1,0 +1,13 @@
+{
+  "catalog_key": "memex-lab/gemini-tts",
+  "catalog_url": "https://www.ui-skills.com/skills/memex-lab/gemini-tts",
+  "source_url": "https://raw.githubusercontent.com/memex-lab/product-launch-video-skill/main/skills/gemini-tts/SKILL.md",
+  "original_sha256": "619c3c999c9e0e7715f204322e296a451793db084a2edfb9fc4c88dfb4a863d7",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

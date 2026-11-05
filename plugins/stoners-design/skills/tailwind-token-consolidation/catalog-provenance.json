@@ -1,0 +1,13 @@
+{
+  "catalog_key": "millionco/tailwind-token-consolidation",
+  "catalog_url": "https://www.ui-skills.com/skills/millionco/tailwind-token-consolidation",
+  "source_url": "https://raw.githubusercontent.com/millionco/skills/main/skills/tailwind-token-consolidation/SKILL.md",
+  "original_sha256": "7c0f4321474c533fb98d42ad1347eed8ebd824e11f5c535a63bcf458a062a242",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

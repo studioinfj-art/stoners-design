@@ -1,0 +1,13 @@
+{
+  "catalog_key": "edenspiekermann/fix-design-system-finding",
+  "catalog_url": "https://www.ui-skills.com/skills/edenspiekermann/fix-design-system-finding",
+  "source_url": "https://raw.githubusercontent.com/edenspiekermann/Skills/main/skills/fix-design-system-finding/SKILL.md",
+  "original_sha256": "95f10bfaaefea59cd44340e33438cc2167b9f09f9a358e075f82752de179390a",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

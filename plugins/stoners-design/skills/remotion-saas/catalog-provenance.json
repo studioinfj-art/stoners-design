@@ -1,0 +1,13 @@
+{
+  "catalog_key": "remotion-dev/remotion-saas",
+  "catalog_url": "https://www.ui-skills.com/skills/remotion-dev/remotion-saas",
+  "source_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-saas/SKILL.md",
+  "original_sha256": "3a39b08776b794f5734f6e7b7af9e9cec024d5bfb55eeaa07bd004567b66dd76",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

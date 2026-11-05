@@ -1,0 +1,13 @@
+{
+  "catalog_key": "AccessLint/accessibility-diff",
+  "catalog_url": "https://www.ui-skills.com/skills/AccessLint/accessibility-diff",
+  "source_url": "https://raw.githubusercontent.com/AccessLint/claude-marketplace/main/plugins/accesslint/skills/accessibility-diff/SKILL.md",
+  "original_sha256": "7b59b85747cb8845858d751eb3efd56d1ef6cb98aef076a2a72c7ef80cd3ae70",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

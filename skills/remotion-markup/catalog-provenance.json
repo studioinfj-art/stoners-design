@@ -1,0 +1,13 @@
+{
+  "catalog_key": "remotion-dev/remotion-markup",
+  "catalog_url": "https://www.ui-skills.com/skills/remotion-dev/remotion-markup",
+  "source_url": "https://raw.githubusercontent.com/remotion-dev/skills/main/skills/remotion-markup/SKILL.md",
+  "original_sha256": "4b93ba32451e84fb0b071f7ca31ae6abc792fe07bf83a7575ae5663afa88a4b5",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

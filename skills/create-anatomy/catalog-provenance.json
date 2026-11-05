@@ -1,0 +1,13 @@
+{
+  "catalog_key": "redongreen/create-anatomy",
+  "catalog_url": "https://www.ui-skills.com/skills/redongreen/create-anatomy",
+  "source_url": "https://raw.githubusercontent.com/redongreen/uSpec/main/skills/create-anatomy/SKILL.md",
+  "original_sha256": "c3a8a654142300536a2ba3a757072bb2c2dd90f74083f3c2eaa491be3417b576",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "lucasmarkes/hairline-create",
+  "catalog_url": "https://www.ui-skills.com/skills/lucasmarkes/hairline-create",
+  "source_url": "https://raw.githubusercontent.com/lucasmarkes/hairline/main/skills/hairline-create/SKILL.md",
+  "original_sha256": "8675ceec106ec227aec00cd6a4ec883333e1acc16da5cc96e8e10a3c758ea841",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

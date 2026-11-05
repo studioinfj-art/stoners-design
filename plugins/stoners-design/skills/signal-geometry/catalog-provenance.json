@@ -1,0 +1,13 @@
+{
+  "catalog_key": "CaliCastle/signal-geometry",
+  "catalog_url": "https://www.ui-skills.com/skills/CaliCastle/signal-geometry",
+  "source_url": "https://raw.githubusercontent.com/CaliCastle/skills/main/skills/signal-geometry/SKILL.md",
+  "original_sha256": "1b85500a67c20e1753570ce91ed6632a03841a81a827a4bf5fa62ea35fbf8568",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

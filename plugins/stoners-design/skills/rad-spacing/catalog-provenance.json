@@ -1,0 +1,13 @@
+{
+  "catalog_key": "nolanperk/rad-spacing",
+  "catalog_url": "https://www.ui-skills.com/skills/nolanperk/rad-spacing",
+  "source_url": "https://raw.githubusercontent.com/nolanperk/rad-spacing/main/rad-spacing.md",
+  "original_sha256": "407a750f23bc654ccdfd59d2d6afa727e995afa3d983488d5147f0f69fcc0dcb",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

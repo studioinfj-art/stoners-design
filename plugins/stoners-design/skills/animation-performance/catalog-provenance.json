@@ -1,0 +1,13 @@
+{
+  "catalog_key": "emilkowalski/animation-performance",
+  "catalog_url": "https://www.ui-skills.com/skills/emilkowalski/animation-performance",
+  "source_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/animation-performance/SKILL.md",
+  "original_sha256": "ceb9dd3fe912615830f725a0120ccf8d012d15a6218001a5cd6c15d38e39a957",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

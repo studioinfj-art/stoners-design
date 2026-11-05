@@ -1,0 +1,13 @@
+{
+  "catalog_key": "emilkowalski/apple-design",
+  "catalog_url": "https://www.ui-skills.com/skills/emilkowalski/apple-design",
+  "source_url": "https://raw.githubusercontent.com/emilkowalski/skills/main/skills/apple-design/SKILL.md",
+  "original_sha256": "77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

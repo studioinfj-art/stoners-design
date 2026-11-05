@@ -1,6 +1,6 @@
 ---
 name: logo-creator
-description: Create, refine, and package logos, brand marks, app icons, favicons, mascots, emblems, monograms, and wordmarks using available image generation tools, design critique, iteration galleries, and optional raster cleanup scripts. Use when the user asks to design a logo or visual identity mark, generate logo concepts, improve an existing logo, prepare logo assets, or compare logo directions.
+description: "Create, refine, and package logos, brand marks, app icons, favicons, mascots, emblems, monograms, and wordmarks using available image generation tools, design critique, iteration galleries, and optional raster cleanup scripts. Use when the user asks to design a logo or visual identity mark, generate logo concepts, improve an existing logo, prepare logo assets, or compare logo directions."
 ---
 
 # Logo Creator

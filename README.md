@@ -2,13 +2,15 @@
 
 # Stoner's Design
 
-63 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
+430 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
 
 The repository combines the open `SKILL.md` format with native manifests for Codex, Claude Code, Gemini CLI, GitHub Copilot CLI, and compatible Cursor workflows. It also includes a dependency-free MCP server for clients that support Streamable HTTP or stdio.
 
-## September 2026 update
+## November 2026 update
 
-10 new skills: prompt-from-output, top-designers-skill, chatgpt-apps, pdf, transcribe, playwright, vercel-deploy, migrate-to-codex, design-patterns, and full-output-enforcement. The collection now includes 63 skills, with refreshed UX critique, design systems, product strategy, handoff, and portfolio guidance.
+367 additions bring the collection to 430 skills. The update expands accessibility, typography, colours, layout, visual critique, Figma systems, UX research, motion, branding, illustration, 3D and frontend craft. Existing skills are retained. Browse the [full catalogue](SKILLS.md) or the [machine-readable source index](skill-catalog.json).
+
+The Claude and Codex marketplace packages carry the same collection. For a smaller start, use the 13-skill starter installer below. Source variants are preserved, so choose the relevant skills for a task instead of applying every style together.
 
 ## What it can do
 
@@ -34,6 +36,25 @@ codex plugin install stoners-design@stoners-design-marketplace
 claude plugin marketplace add studioinfj-art/stoners-design
 claude plugin install stoners-design@stoners-design-marketplace
 ```
+
+### Local installation and Claude chat uploads
+
+Clone or download this repository and open the folder in your assistant. Read `scripts/install-skills.py`, then choose one command:
+
+```bash
+python3 scripts/install-skills.py claude starter
+python3 scripts/install-skills.py codex starter
+```
+
+Replace `starter` with `all` for the complete collection, or with an exact skill name from [SKILLS.md](SKILLS.md). Existing destination folders are skipped. The installer copies files and adapts personal skill paths; it does not install apps, execute exported scripts or connect accounts. Open a fresh session afterwards. In Claude Code, run `/skills` to check discovery. [Claude Code skill documentation](https://code.claude.com/docs/en/skills).
+
+For Claude web or desktop chat, create the individual starter uploads:
+
+```bash
+python3 scripts/install-skills.py claude-zip starter
+```
+
+Enable code execution/file creation, then use Customize > Skills > + > Create skill > Upload a skill. Upload one ZIP from `dist/claude-upload` at a time and enable it. Use an exact skill name or `all` instead of `starter` to generate other uploads. These ZIPs use short portable metadata. Local filesystem and external-tool workflows may require Claude Code. [Claude setup guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### Gemini CLI
 
@@ -86,13 +107,17 @@ To run the MCP locally instead, clone the repository and configure this stdio se
 }
 ```
 
-The MCP exposes `list_design_skills`, `search_design_skills`, `get_design_skill`, and `get_design_skill_file`, plus one readable resource per skill.
+The MCP exposes `list_design_skills`, `search_design_skills`, `get_design_skill`, and `get_design_skill_file`, plus one readable resource per skill. The hosted function serves instructions and supporting text. Binary media and fonts remain in the Git repository where included, but are excluded from the hosted text-only MCP bundle.
 
 ## Requirements
 
 - Node.js 18 or later for MCP
 - The host AI tool's current plugin, extension, Agent Skills, or MCP support
 - Any tool-specific dependencies named by an individual skill, such as Figma access or a frontend runtime
+
+## Compatibility
+
+Plugin instruction exports do not supply their original tools. Figma, Mobbin, Adobe and image/video services need separately available tools, authentication and any required subscriptions. Codex-specific calls must be mapped to actual Claude capabilities where equivalents exist. Installer and MCP checks are not a claim that every exported workflow has been executed in every host. Original source benchmarks and platform claims are not newly verified by this update.
 
 ## Licensing
 

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/real-content-design",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/real-content-design",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/real-content-design/SKILL.md",
+  "original_sha256": "61288c1cd5c98ddd647de93b330f6dd5c5820df482bb83ef53092c586c382a19",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

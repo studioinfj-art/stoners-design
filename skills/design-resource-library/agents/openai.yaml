@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Resource Library"
+  short_description: "Choose saved design references, skills and MCP tools"
+  default_prompt: "Use $design-resource-library to select and apply the right resources for this design task."
+policy:
+  allow_implicit_invocation: true

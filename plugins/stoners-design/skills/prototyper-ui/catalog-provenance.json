@@ -1,0 +1,13 @@
+{
+  "catalog_key": "PrototyperAI/prototyper-ui",
+  "catalog_url": "https://www.ui-skills.com/skills/PrototyperAI/prototyper-ui",
+  "source_url": "https://raw.githubusercontent.com/PrototyperAI/prototyper-ui/main/apps/docs/skill/SKILL.md",
+  "original_sha256": "32f0aa54b711844b520595ccac922b2e54d99f4b751893f1fd73b305ea27a411",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

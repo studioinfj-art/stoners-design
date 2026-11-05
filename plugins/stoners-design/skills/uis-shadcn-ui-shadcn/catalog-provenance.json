@@ -1,0 +1,13 @@
+{
+  "catalog_key": "shadcn-ui/shadcn",
+  "catalog_url": "https://www.ui-skills.com/skills/shadcn-ui/shadcn",
+  "source_url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/skills/shadcn/SKILL.md",
+  "original_sha256": "93951e5e83f616a3e046491c00d770bd54c0a64164706cd1191822a233d27592",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "lucasmarkes/hairline-adopt",
+  "catalog_url": "https://www.ui-skills.com/skills/lucasmarkes/hairline-adopt",
+  "source_url": "https://raw.githubusercontent.com/lucasmarkes/hairline/main/skills/hairline-adopt/SKILL.md",
+  "original_sha256": "0b53d688ce047d5bcca29fe4d2ae3d834ed4b9ff5100c02de72e7e4913404f42",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

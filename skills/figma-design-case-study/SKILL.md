@@ -1,6 +1,6 @@
 ---
 name: figma-design-case-study
-description: Turn a Figma file, prototype, flow, or selected nodes into an interactive, story-driven, visual-first product design case study that explains decisions through behavior, trade-offs, and evidence. Use when Codex is asked to create, rewrite, or sharpen portfolio case studies, redesign writeups, or business-facing design summaries from Figma URLs, node IDs, screenshots, or exported frames.
+description: "Turn a Figma file, prototype, flow, or selected nodes into an interactive, story-driven, visual-first product design case study that explains decisions through behavior, trade-offs, and evidence. Use when Codex is asked to create, rewrite, or sharpen portfolio case studies, redesign writeups, or business-facing design summaries from Figma URLs, node IDs, screenshots, or exported frames."
 ---
 
 # Figma Design Case Study

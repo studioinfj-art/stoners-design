@@ -1,0 +1,13 @@
+{
+  "catalog_key": "diffusionstudio/text-to-lottie",
+  "catalog_url": "https://www.ui-skills.com/skills/diffusionstudio/text-to-lottie",
+  "source_url": "https://raw.githubusercontent.com/diffusionstudio/lottie/main/skills/text-to-lottie/SKILL.md",
+  "original_sha256": "d2e5e6151f07e8660d8458c8bbcf7ba8b0f02caa04c1d535f523352a0d8442fd",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

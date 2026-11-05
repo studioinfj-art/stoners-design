@@ -1,0 +1,13 @@
+{
+  "catalog_key": "wshobson/interaction-design",
+  "catalog_url": "https://www.ui-skills.com/skills/wshobson/interaction-design",
+  "source_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/ui-design/skills/interaction-design/SKILL.md",
+  "original_sha256": "87f2765ed1deeef3f1c06f9e4338ff103c391c6c4adcdffc885f3516b7c34ff2",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

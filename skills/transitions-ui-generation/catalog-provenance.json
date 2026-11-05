@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Jakubantalik/transitions-ui-generation",
+  "catalog_url": "https://www.ui-skills.com/skills/Jakubantalik/transitions-ui-generation",
+  "source_url": "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/skills/transitions-ui-generation/SKILL.md",
+  "original_sha256": "3adcf2383602801e2c60f4477b635d0fdc46a680d5d276145a3ee3429edfa781",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

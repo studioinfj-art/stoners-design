@@ -1,0 +1,13 @@
+{
+  "catalog_key": "nvillapiano/cc-figma-component",
+  "catalog_url": "https://www.ui-skills.com/skills/nvillapiano/cc-figma-component",
+  "source_url": "https://raw.githubusercontent.com/nvillapiano/component-contracts-figma/main/skills/cc-figma-component/SKILL.md",
+  "original_sha256": "e1e8046ee79235585eff519eb799b87fb66d186c974749bdc0ea67837e19592b",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

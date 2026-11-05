@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Leonxlnx/stitch-skill",
+  "catalog_url": "https://www.ui-skills.com/skills/Leonxlnx/stitch-skill",
+  "source_url": "https://github.com/Leonxlnx/taste-skill-classics/tree/main/skills/stitch-skill",
+  "original_sha256": "c8b140c2db87e23a7bfe06b1bac891b95dcb5f1401560d6a2f8f7dc70a3f4cbd",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

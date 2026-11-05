@@ -1,6 +1,6 @@
 ---
 name: framer-motion
-description: 'Use this skill when the user wants to add animations to a React project using Framer Motion. Triggers on: "animate", "animation", "framer motion", "framer", "motion", "transition", "page transition", "scroll animation", "hover animation", "fade in", "slide in", "spring animation", "whileHover", "whileTap", "variants", "AnimatePresence", "useScroll", "useTransform", "layout animation", "drag animation", "gesture". Also use when the user asks to make a React UI "more animated", "more dynamic", "feel alive", or "more interactive".'
+description: "Use this skill when the user wants to add animations to a React project using Framer Motion. Triggers on: \"animate\", \"animation\", \"framer motion\", \"framer\", \"motion\", \"transition\", \"page transition\", \"scroll animation\", \"hover animation\", \"fade in\", \"slide in\", \"spring animation\", \"whileHover\", \"whileTap\", \"variants\", \"AnimatePresence\", \"useScroll\", \"useTransform\", \"layout animation\", \"drag animation\", \"gesture\". Also use when the user asks to make a React UI \"more animated\", \"more dynamic\", \"feel alive\", or \"more interactive\"."
 ---
 
 This skill guides the implementation of high-quality animations in React using Framer Motion (v12+, imported as `motion` from the `motion/react` package).

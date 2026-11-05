@@ -1,0 +1,13 @@
+{
+  "catalog_key": "CaliCastle/chalk-logic",
+  "catalog_url": "https://www.ui-skills.com/skills/CaliCastle/chalk-logic",
+  "source_url": "https://raw.githubusercontent.com/CaliCastle/skills/main/skills/chalk-logic/SKILL.md",
+  "original_sha256": "4edc29d603863ee89f65fab89daa7a663a2dd63fb44bedaada4ceab371aa46a9",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "pbakaus/adapt",
+  "catalog_url": "https://www.ui-skills.com/skills/pbakaus/adapt",
+  "source_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/skill/reference/adapt.md",
+  "original_sha256": "88e9a46a91b6ddd1059f03f578bd0f9bbe6d212d6a395124379b9bb5c97c5cf2",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

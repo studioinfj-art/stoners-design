@@ -1,0 +1,13 @@
+{
+  "catalog_key": "samyost1/3dicon",
+  "catalog_url": "https://www.ui-skills.com/skills/samyost1/3dicon",
+  "source_url": "https://raw.githubusercontent.com/samyost1/3dicon/main/skills/3dicon/SKILL.md",
+  "original_sha256": "65d6946516477b73d98c12e50b94b75a5a82e5f51cd549e48e6c705c7caa4e4e",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

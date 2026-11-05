@@ -1,0 +1,13 @@
+{
+  "catalog_key": "heygen-com/hyperframes-registry",
+  "catalog_url": "https://www.ui-skills.com/skills/heygen-com/hyperframes-registry",
+  "source_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/skills/hyperframes-registry/SKILL.md",
+  "original_sha256": "1c7b27632c9ea9febaafc2d9af073b377029f46be4bee70d75b5e713eb698423",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

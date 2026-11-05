@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/write-first-design",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/write-first-design",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/write-first-design/SKILL.md",
+  "original_sha256": "88deab2c885b8a24a176d0f80941246ef2dc70203098ca446d10169e2bf50959",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

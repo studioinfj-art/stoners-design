@@ -1,0 +1,13 @@
+{
+  "catalog_key": "jakubkrehel/better-typography",
+  "catalog_url": "https://www.ui-skills.com/skills/jakubkrehel/better-typography",
+  "source_url": "https://raw.githubusercontent.com/jakubkrehel/skills/main/skills/better-typography/SKILL.md",
+  "original_sha256": "e60ca6467ba60e68f95ed2d2cfa35f2a850d96ef2a0c0d3fcfcfd9510e51f184",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

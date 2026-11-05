@@ -1,0 +1,13 @@
+{
+  "catalog_key": "latent-spaces/brag",
+  "catalog_url": "https://www.ui-skills.com/skills/latent-spaces/brag",
+  "source_url": "https://raw.githubusercontent.com/latent-spaces/brag/main/skills/brag/SKILL.md",
+  "original_sha256": "4cd47d39c35bbc70d99ad6ad76aaae7b15b84f14721cf94fd65417fd51658cae",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

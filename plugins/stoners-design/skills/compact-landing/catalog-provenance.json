@@ -1,0 +1,13 @@
+{
+  "catalog_key": "Danilaa1/compact-landing",
+  "catalog_url": "https://www.ui-skills.com/skills/Danilaa1/compact-landing",
+  "source_url": "https://raw.githubusercontent.com/Danilaa1/compact-landing-skill/main/skills/compact-landing/SKILL.md",
+  "original_sha256": "8a39394a6cae39cf1c56b4c04ee3cb9489246e9d9e01d2e42bb871d64c69fdba",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

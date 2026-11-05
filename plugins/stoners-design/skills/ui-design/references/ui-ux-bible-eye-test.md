@@ -2,7 +2,7 @@
 
 ## Source and scope
 
-Adapted from the user-provided `UI_UX_Bible.pdf` (9 pages), reviewed as extracted text and rendered pages on 2026-09-20. Original source: `/Users/ashish/Downloads/UI_UX_Bible.pdf`. These notes are self-contained; the original file is not required at runtime.
+Adapted from the user-provided `UI_UX_Bible.pdf` (9 pages), reviewed as extracted text and rendered pages on 2026-09-20. Original source: `~/Downloads/UI_UX_Bible.pdf`. These notes are self-contained; the original file is not required at runtime.
 
 The PDF uses simplified paired diagrams and illustrative product names. They are teaching examples, not live product audits, user research, or measured conversion results. Its practice prompts are optional exercises, not permission to change project files. Apply the relevant principles within the requested scope and the existing design system.
 

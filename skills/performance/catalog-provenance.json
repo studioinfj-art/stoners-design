@@ -1,0 +1,13 @@
+{
+  "catalog_key": "addyosmani/performance",
+  "catalog_url": "https://www.ui-skills.com/skills/addyosmani/performance",
+  "source_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/main/skills/performance/SKILL.md",
+  "original_sha256": "b0c220185d88c61f7770eb127d8facf86c86d2dd1fd82b86e15a4965a0137265",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

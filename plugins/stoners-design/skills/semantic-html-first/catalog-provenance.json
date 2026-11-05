@@ -1,0 +1,13 @@
+{
+  "catalog_key": "kemiljk/semantic-html-first",
+  "catalog_url": "https://www.ui-skills.com/skills/kemiljk/semantic-html-first",
+  "source_url": "https://raw.githubusercontent.com/kemiljk/skills/main/skills/semantic-html-first/SKILL.md",
+  "original_sha256": "7b1904e96e76de05d39de4bddeb3f52824741721e129c47e357eef4998b6016d",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

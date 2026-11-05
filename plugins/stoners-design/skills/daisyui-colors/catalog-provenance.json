@@ -1,0 +1,13 @@
+{
+  "catalog_key": "saadeghi/daisyui-colors",
+  "catalog_url": "https://www.ui-skills.com/skills/saadeghi/daisyui-colors",
+  "source_url": "https://raw.githubusercontent.com/saadeghi/daisyui/master/skills/daisyui/colors/SKILL.md",
+  "original_sha256": "655e2eef74d8f1f6f517044d58fd7115c4384687148a99073ff179da7f1b482f",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

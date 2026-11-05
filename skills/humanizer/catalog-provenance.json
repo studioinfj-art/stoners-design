@@ -1,0 +1,13 @@
+{
+  "catalog_key": "blader/humanizer",
+  "catalog_url": "https://www.ui-skills.com/skills/blader/humanizer",
+  "source_url": "https://raw.githubusercontent.com/blader/humanizer/main/SKILL.md",
+  "original_sha256": "0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

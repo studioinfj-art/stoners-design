@@ -1,6 +1,6 @@
 ---
 name: google-design
-description: Redesign, critique, or implement user-provided frames, screens, flows, prototypes, Figma nodes, screenshots, or frontend UI using current Google Design and Material Design 3 guidance. Use when the user asks for a Google-style, Material 3, Material You, M3 Expressive, Android-like, Google UX, interaction, ergonomic, accessibility, component-system, or design-quality upgrade across UX, UI, motion, content, navigation, controls, states, and responsive behavior.
+description: "Redesign, critique, or implement user-provided frames, screens, flows, prototypes, Figma nodes, screenshots, or frontend UI using current Google Design and Material Design 3 guidance. Use when the user asks for a Google-style, Material 3, Material You, M3 Expressive, Android-like, Google UX, interaction, ergonomic, accessibility, component-system, or design-quality upgrade across UX, UI, motion, content, navigation, controls, states, and responsive behavior."
 ---
 
 # Google Design

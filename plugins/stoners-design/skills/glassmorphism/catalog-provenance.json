@@ -1,0 +1,13 @@
+{
+  "catalog_key": "iart-ai/glassmorphism",
+  "catalog_url": "https://www.ui-skills.com/skills/iart-ai/glassmorphism",
+  "source_url": "https://raw.githubusercontent.com/iart-ai/web-animation-skills/main/skills/glassmorphism/SKILL.md",
+  "original_sha256": "661240900f170e695faf52adf3bbbcd2686121172e6caac8e67e64298eff6868",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}

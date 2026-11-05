@@ -1,6 +1,6 @@
 {
   "name": "stoners-design-mcp",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
   "description": "Dependency-free MCP server for the Stoner's Design skill collection",
@@ -9,7 +9,8 @@
   },
   "scripts": {
     "test": "node scripts/validate.mjs && node scripts/test-http.mjs",
-    "test:http": "node scripts/test-http.mjs"
+    "test:http": "node scripts/test-http.mjs",
+    "sync:plugin": "node scripts/sync-plugin.mjs"
   },
   "engines": {
     "node": ">=18"

@@ -1,0 +1,13 @@
+{
+  "catalog_key": "raphaelsalaja/mastering-animate-presence",
+  "catalog_url": "https://www.ui-skills.com/skills/raphaelsalaja/mastering-animate-presence",
+  "source_url": "https://raw.githubusercontent.com/raphaelsalaja/skill/main/skills/mastering-animate-presence/SKILL.md",
+  "original_sha256": "75a027a2ef484a256b6aaa12e34c5d0b2b40516dafac65e582c9a397e8f26716",
+  "adaptations": [
+    "Namespaced only on collision",
+    "Codex-compatible frontmatter",
+    "Design-task scope and user preference precedence",
+    "Automatic selection enabled at user request"
+  ],
+  "installed_on": "2026-10-23"
+}
