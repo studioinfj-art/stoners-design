@@ -60,6 +60,10 @@ Models output the median of their training data. Slop appears when that median i
 - [ ] Do edge states exist?
 - [ ] Would you defend every leftover default as deliberate?
 
+## Comparing interactive explorations
+
+For choosing between AI-generated flows, read [Design Campus comparison practice](references/design-campus-prototypes.md). It adds a task-based comparison rubric and checks for prototype states, while keeping repository changes within the user's authorized scope.
+
 ## Source essays
 
 - The slop isn't the models

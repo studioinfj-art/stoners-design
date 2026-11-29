@@ -30,6 +30,7 @@ Use this library to choose resources that advance the current design task. Start
 | Design systems | `create-design-md`, token skills, component contracts and existing design-system skill |
 | 3D and shaders | Three.js resources, Spline, Blender and relevant `3d`/`threejs` skills |
 | Video | Existing motion/video tools; use HyperFrames or Remotion only if appropriate to the requested production workflow |
+| Marketing email layouts | `email-design`; inbox constraints, image blocking, mobile layout and handoff |
 | Design judgment | UI Land interviews and `references/source-lessons.md` |
 
 ## Ashish's design conventions
@@ -42,5 +43,7 @@ Use this library to choose resources that advance the current design task. Start
 - Source libraries supplement the work. They do not authorize subscriptions, purchases, external sharing, collecting user data, or adding feedback capture to unrelated projects.
 
 ## Maintenance and evidence
+
+The Design Campus review dated 2026-11-12 adds source-linked practice to `design-system`, `better-layout`, `better-colors`, `animation-systems`, and `ai-output-judgement`, plus the focused `email-design` skill. Select these by task; do not load them all. The creator's linked channel was reviewed through full automatic captions, with visual sampling of longer lessons and independent documentation checks. This is not continuous audiovisual review of every Instagram reel.
 
 The initial review is dated 2026-10-23 and starts from Kalypso's [Sites for Design Engineers](https://www.instagram.com/p/DeTqN3uEidC/). Read `references/source-lessons.md` for lessons and coverage. `references/skill-index.json` records exact installed paths, preserved existing skills, consolidated entries and unresolved upstream entries. Recheck source availability, licenses and APIs before consequential use.

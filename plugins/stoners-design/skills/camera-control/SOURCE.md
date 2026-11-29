@@ -1,0 +1,7 @@
+# Source and licenses
+
+Imported from [Open Higgsfield Skills](https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/camera-control). Original instructions and scripts are MIT licensed by Kyle Durepos. For copied files and runtime model terms, see the [upstream license index](https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/THIRD_PARTY_LICENSES.md).
+
+| Skill | Upstream | Author | License | Copied material | Model terms |
+| --- | --- | --- | --- | --- | --- |
+| `camera-control` | [jalajbhandula/motionfield](https://github.com/jalajbhandula/motionfield/tree/627ea3a15a18bbc6cdd085ea478efb0567c5c16f)<br>[IDEA-Research/DWPose](https://github.com/IDEA-Research/DWPose/tree/onnx)<br>[Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/abb9cf6477b59c52dbe234c67f82318dadd872b2)<br>[szprivate/agentY](https://github.com/szprivate/agentY/tree/336ae72a1a0aa21dd58329686c3aa974df94e83f) | Jalaj Bhandula (@jalajbhandula)<br>IDEA-Research / DWPose authors<br>Comfy Org (@Comfy-Org)<br>szprivate (@szprivate) | MIT<br>Apache-2.0 (vendored inside motionfield_nodes/dwpose_onnx; LICENSE + NOTICE inside)<br>MIT<br>MIT | API graphs (_meta key removed) + motionfield_nodes node pack (MIT) + .defaults.json values follow its catalog<br>dwpose_onnx inside the bundled node pack<br>3 UI-format templates (Wan Fun Camera, ATI)<br>camera-move-control reference | Wan 2.1/2.2 Fun Camera, ATI: Apache-2.0 (unverified) |

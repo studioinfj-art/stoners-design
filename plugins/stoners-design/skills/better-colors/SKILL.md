@@ -84,6 +84,10 @@ The space is a look, not a correctness setting. Default to `in oklab`, and reach
 | `text-white` on a Tailwind `500` fill | Measure it; white on most `500` hues fails 4.5:1, so move the fill to `600` |
 | `oklch()` chroma beyond sRGB with no sRGB value declared before it | Declare the sRGB value first, then the vivid one inside `@media (color-gamut: p3)` |
 
+## Design Campus theme-change practice
+
+For rebranding, seasonal themes, variable bindings and opacity aliases, read [the regression practice notes](design-campus-colors.md). They add checks for preserving status meaning and verifying actual propagation beyond the Figma file.
+
 ## Reporting
 
 **Severity.** `HIGH` makes content unreadable or assigns a misleading semantic color. `MEDIUM` is a noticeable theme, token or gamut failure. `LOW` is isolated polish.

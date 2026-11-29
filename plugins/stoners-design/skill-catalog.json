@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "updated": "2026-11-05",
-  "count": 430,
-  "added": 367,
+  "version": "0.7.0",
+  "updated": "2026-11-29",
+  "count": 473,
+  "added": 43,
   "skills": [
     {
       "name": "12-principles-of-animation",
@@ -28,6 +28,21 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "fae758ed8f658dee922ac9b8d812cfd59c9d2dd2abc2010c884b9a3dec37a322"
+    },
+    {
+      "name": "3dviz-pro-max",
+      "description": "Design and build expressive 3D scenes, explainers and interactive models with grounded subject knowledge. Use for 3D creation or edits, including scientific visualization and spatial puzzles.",
+      "category": "3D and visual explanations",
+      "source": "viettranx/3dviz-pro-max",
+      "source_url": "https://github.com/viettranx/3dviz-pro-max/tree/d077e0e68915c25be8e71d74684d3144fd1c2aca/skills/3dviz-pro-max",
+      "dependencies": [
+        "Three.js",
+        "Python",
+        "Optional Blender"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "5ec54f8c27ccd06793d47ec168b4a0e61c22ca345c11774e9214c9f83478abbc"
     },
     {
       "name": "60fps-animation",
@@ -283,7 +298,7 @@
       "dependencies": [],
       "starter": false,
       "added_in": "0.6.0",
-      "sha256": "9a09ede3bf9dafd41614bf09a7e849d1b04511dff19fd17613ccfb197d7362c6"
+      "sha256": "e672141ad689e1083f7ccb00dadcc4a17cc73540f7d0dcb39c6964c8bff51808"
     },
     {
       "name": "analytics",
@@ -416,7 +431,7 @@
       "dependencies": [],
       "starter": false,
       "added_in": "0.6.0",
-      "sha256": "7a10c61836611f58d68896af7fa951884a2e1b80ef9c712fb705c155a758b4c5"
+      "sha256": "e8a878923a7a0d456a18b9173df1376a99d9dfa9f39062ec017593932806cddf"
     },
     {
       "name": "animation-vocabulary",
@@ -570,6 +585,20 @@
       "sha256": "fc199c59d79048e8847b6220c6477e44f89d6fdf3af2b85a7cd37367e85cbb86"
     },
     {
+      "name": "audio-driven-motion",
+      "description": "Make video whose motion is driven by an audio track (a talking or singing avatar with body motion, or music-reactive motion) using open-weights LTX-2 audio-to-video, LTX-2.3 image+audio-to-video, Wan 2.2 S2V, InfiniteTalk or HuMo in ComfyUI. Use for presenters, singers and audio-synced performance beyond mouth-only lip-sync.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/audio-driven-motion",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "4a08ad46c3d60fce8474b525e113f24d340708e7418f8f99ae2fb7455fb5c181"
+    },
+    {
       "name": "audit-design-system",
       "description": "For design and frontend tasks: Audit a Figma screen or component for design-system integration drift, including missing shared components, local overrides, and unbound tokens.",
       "category": "Figma and design systems",
@@ -582,6 +611,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "202ec3efc3799cb7ee1f4589d87f41dae554529ddb88e812f58a89fd276b0177"
+    },
+    {
+      "name": "background-matte",
+      "description": "Remove or replace backgrounds and pull mattes with open-weights BiRefNet in ComfyUI (stills to transparent or solid colour, video background removal), plus PlateLock plate compositing (difference matte, temporal stabilise, fidelity report) to put a generated element back onto a real plate. Use for product shots, compositing and green-screen style work.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/background-matte",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "8b8e2228fb521b445a299128269d3a15b8a9a1a9f006b889976aa9f5939274bf"
     },
     {
       "name": "balise-ux-writing",
@@ -676,7 +719,7 @@
       "dependencies": [],
       "starter": true,
       "added_in": "0.6.0",
-      "sha256": "bf36d8b71087b82694f5eb5287f184d17289683d712cd3ca4bb8d3557db7878d"
+      "sha256": "63d7eebf5427909dc97ed5cc0001c6f616188b4add1373993343f50d3a6659c7"
     },
     {
       "name": "better-interface",
@@ -700,7 +743,7 @@
       ],
       "starter": true,
       "added_in": "0.6.0",
-      "sha256": "b0a44ff05794153459ab973473b4b23e671992460a82b79e588866739a6ee024"
+      "sha256": "fd5f212d9660ad3f68baad21baebe2da647e79f0c59c64140001054b64cfde02"
     },
     {
       "name": "better-typography",
@@ -935,6 +978,34 @@
       "sha256": "b4186da18b9187b744939016861ac39f3b32af724d5b17af170bb12b84be0f39"
     },
     {
+      "name": "camera-control",
+      "description": "Animate a still with an explicit, repeatable camera move (named trajectories such as orbit, dolly or crane, or drawn ATI point tracks) using open-weights Wan Fun Camera and Wan ATI in ComfyUI. Use when the camera path must be exact rather than prompted.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/camera-control",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "68b68c3f7cc21e48308a56b01afa3fb1f4dafaa85f856d685d73006b5621409c"
+    },
+    {
+      "name": "camera-lens-lut",
+      "description": "Apply film-style camera moves (handheld, push, drift), lens effects, a 3D .cube grade LUT and letterboxing to a clip in ComfyUI with the bundled Backlot node pack. Use as a finishing pass on generated shots.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/camera-lens-lut",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "7f344f42c06e2096df204b3e2d1457827eb0a2d13656f21b28590120d6baeddd"
+    },
+    {
       "name": "canvas-design",
       "description": "For design and frontend tasks: Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
       "category": "Writing and critique",
@@ -985,6 +1056,20 @@
       "sha256": "b89d7940dd727d63c5e3a9c681122ea2c377e882f43e58c12c007c50cba499aa"
     },
     {
+      "name": "character-swap-h3",
+      "description": "Swap a person, face or object in an existing clip for a reference image using open-weights MiniMax H3 (local weights) with D3voz's one-click swap nodes, or an open LTX-2.3 motion-swap fallback. Use for recasting, outfit/product swaps and face fixes.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/character-swap-h3",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "2870742c6b7f9e7fb961abc9ed8f1adc04135b08571dcd3407b3b28e215736df"
+    },
+    {
       "name": "chatgpt-apps",
       "description": "Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that combine an MCP server and widget UI. Use when Codex needs to design tools, register UI resources, wire the MCP Apps bridge or ChatGPT compatibility APIs, apply Apps SDK metadata or CSP or domain settings, or produce a docs-aligned project scaffold. Prefer a docs-first workflow by invoking the openai-docs skill or OpenAI developer docs MCP tools before generating code.",
       "category": "UI and frontend design",
@@ -997,6 +1082,21 @@
       "starter": false,
       "added_in": "earlier",
       "sha256": "48a81cd380004c9a5e2c1f5e3195995eb634cf7448879452df7346ceb8f83e6b"
+    },
+    {
+      "name": "cinematic-film",
+      "description": "Makes narrated cinematic films entirely from code, on any subject. One continuous camera glides over one designed world of photos, documents, cards, maps with routes and big numbers, with every stamp, highlight and number landing on the narrator's word, then sound effects, an optional score and burned-in captions. For documentaries and history, product launches, brand and founder stories, science and tech explainers, biographies and true crime. Covers the script, voiceover from any TTS split into timed lines, images (archives with their licences, your own photos, AI stills), a beat table, the scene, self-review stills and a memory-safe parallel render. Use for \"make a cinematic video about\", \"documentary about\", \"explainer video\", \"launch film\", \"Vox-style video\", \"evidence board animation\", or turning a story into a video for X, YouTube or TikTok.",
+      "category": "Motion and video",
+      "source": "Moh4696/cinematic-skill",
+      "source_url": "https://github.com/Moh4696/cinematic-skill/tree/bf435561c6203f90f971300efe952b68b5ec3417/skills/cinematic-film",
+      "dependencies": [
+        "Python",
+        "Skia",
+        "FFmpeg"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "ec2aa1f5ff38b89073f6179d77ea585a299548ec2b59484af4a48f02f6727cb7"
     },
     {
       "name": "cinematic-shot",
@@ -1021,6 +1121,34 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "838c334c22dd3883d3798897a7717b1dbb902b95998fb06ee494d1e27baecfde"
+    },
+    {
+      "name": "comfyui-connect",
+      "description": "Submit ComfyUI API-format workflows to any ComfyUI server (local, a Google Colab tunnel, or a hosted instance), poll for completion, download outputs, upload inputs, and cancel jobs. Use whenever another skill needs to run a ComfyUI workflow.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/comfyui-connect",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "eea4a963c45aef3423b6cfb9e0ceb0e76b3968f2c09f15acdf194c9840644e37"
+    },
+    {
+      "name": "comfyui-preflight",
+      "description": "Check, before submitting, that a ComfyUI server has every node type and model weight file a workflow needs. Reads /object_info only; submits nothing. Use before the first run of any workflow on a new or changed server (local, Google Colab, or hosted).",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/comfyui-preflight",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "46ee8a03cda4d3010a8e5d8cabe0fffdd7d223b9c5fc2a5012bbd6db45acecdb"
     },
     {
       "name": "compact-landing",
@@ -1078,6 +1206,33 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "3675a1350ff8e0e1432ba75d0c414e226b7e02a7553f84ccf705521551c15ef9"
+    },
+    {
+      "name": "continuity-check",
+      "description": "Sweep adjacent shots and takes for continuity breaks (cast, wardrobe, props, grade, lighting, screen direction, timing) at plan level and take level, and report findings with proposed fixes - never edits. Use before locking a cut, after a take is replaced, or when asked \"do these cut together?\".",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/continuity-check",
+      "dependencies": [
+        "Vision-language model"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "ca96b3a6ff51aba513f57ecafa400596e52c6282ef84a977b62a60ec40d538bc"
+    },
+    {
+      "name": "control-to-video",
+      "description": "Generate video that follows a control signal (depth, OpenPose skeleton or canny edges extracted from a reference or previs clip) with open-weights LTX-2 and Wan 2.2 Fun Control / Wan VACE in ComfyUI. Use when motion, blocking or layout must match a source clip exactly.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/control-to-video",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "544567bef1ec6f3250ca50934150e1f3d09648888613f5901fab1f933c1596a4"
     },
     {
       "name": "core-web-vitals",
@@ -1368,7 +1523,7 @@
       ],
       "starter": false,
       "added_in": "0.6.0",
-      "sha256": "a69e8f9b7df58662cd6036d1df655e0f7b0219b5577811ace928a78bd0a9c6bb"
+      "sha256": "ca416bd1ce607d1263c7c7a424410c89db44beb43506d3e315cd4101fa32d7b7"
     },
     {
       "name": "design-review",
@@ -1392,7 +1547,7 @@
       ],
       "starter": true,
       "added_in": "earlier",
-      "sha256": "c96e9ae7d4555afec293a103d4ff9669a52f0dac8757e7a38588117c3227dd76"
+      "sha256": "a1aa786daddc9900386e975da1cb3ba97929959ff4662fb4c21469af011fd418"
     },
     {
       "name": "design-system-boss",
@@ -1755,6 +1910,47 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "e9c5f18209ef0d34174e70866cf18ef8ebe3229ff74e6aff6be6b0a75ce84ec6"
+    },
+    {
+      "name": "earshot",
+      "description": "Make sounds with earshot whenever a product, game, page, animation or film needs a sound and no recording is at hand - interface sounds (taps, toggles, hovers, typing, success, error, notifications), everyday foley for games, 3D and video (footsteps, doors, drawers, switches, keys, cloth, glass, water, metal, swings, punches, explosions, animals, kitchen and street sounds), ambience beds (fire, sea, rain, wind, crickets, a cafe, a street), game sounds (coins, fanfares, 8-bit), drums, motion-design effects and a few short music loops, one at a time (earshot make) or as one family (earshot make --set / make_set), and build what the catalogue lacks from recorded parts named in words, heard and tuned by earshot's ears (earshot build, recipes). Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear - picking a sound effect, music or ambience from candidates, finding the cleanest moment in a recording, checking whether audio reads as a real recording or as code-synthesized, reviewing a soundtrack or a video's audio (what happens when, sync to picture, loudness, mix), A/B-ing a mix change, searching a recipe by listening (earshot forge), or giving a code-made film its sound effects from the shipped bank (earshot sfx / kit). Use it before telling anyone how audio sounds.",
+      "category": "Motion and video",
+      "source": "Leonxlnx/earshot",
+      "source_url": "https://github.com/Leonxlnx/earshot/tree/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/skills/earshot",
+      "dependencies": [
+        "Earshot"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "853c0085b724714e6fbf41c5363a03f4445f7d381ce9ca2b8e65cf9bf0de7b23"
+    },
+    {
+      "name": "effect-recipe-read",
+      "description": "Reverse-engineer a video effect into a reusable JSON recipe: a local Qwen3-VL 8B reads START/MIDDLE/END frames of a reference clip and writes the end-frame and motion prompts, then an open LTX-2 + Qwen edit graph applies the recipe to the user's photo (forkfield). Use for \"make this effect with my photo\" from a reference clip.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/effect-recipe-read",
+      "dependencies": [
+        "Vision-language model",
+        "FFmpeg"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "1797bfeeedc6628a5c8a61c8a9355aa37be4935817b7326452a600b75f5ced79"
+    },
+    {
+      "name": "email-design",
+      "description": "Design or audit marketing emails for inbox readability, mobile adaptation, image blocking, dark mode and implementation handoff. Use for email layouts or templates, not for sending campaigns or general website design.",
+      "category": "Writing and critique",
+      "source": "Stoner’s Design",
+      "source_url": "https://www.youtube.com/watch?v=si-Bt07EiNc",
+      "dependencies": [
+        "Optional Figma",
+        "Email client testing"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "958d2883538dbfca0849416f49dffab14603584049f8b3b524f277c805571dab"
     },
     {
       "name": "emil-design-eng",
@@ -2120,6 +2316,20 @@
       "sha256": "91da5947ff2f51b3597b13caa68f103f66f0f79635c33a0720e46c8a6f9742c4"
     },
     {
+      "name": "film-assembly",
+      "description": "Cut the final film with ffmpeg - normalise clips to one size/fps, join with cuts or crossfades (optionally snapped to music beats), lay narration over a ducked music bed, and export for 16:9, 9:16, 1:1 or 4:5. Use when all shots and audio are approved.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/film-assembly",
+      "dependencies": [
+        "FFmpeg",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "8bb1ddb77058633aedec50a74d73649bac8abf605c6ac916bb2d56ad4cfef6e2"
+    },
+    {
       "name": "find-animation-opportunities",
       "description": "For design and frontend tasks: Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
       "category": "Motion and video",
@@ -2194,6 +2404,20 @@
       "sha256": "2faf3e858a9249d8854cb1f80de8f5c828f207ecfeb7dd79a4938a802ee81f49"
     },
     {
+      "name": "flux3-klein-stills",
+      "description": "Generate stills and keyframes with open-weights FLUX Klein (distilled FLUX 3 Klein, FLUX 3 Klein base with prompt upsampling, or FLUX.2 Klein 4B/9B) through ComfyUI. Use for shot keyframes, character references and any text-to-image still.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/flux3-klein-stills",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "1c0d81d879ca5944c716a57e9013f6976d87ec6b0a1d560ced1933c93e8f97dc"
+    },
+    {
       "name": "founding-product-designer",
       "description": "Product design strategy and critique skill for founder-level product thinking, data-driven UX, and early-stage product decisions. Use when Codex is asked to act as a product designer, founding designer, design partner, UX/product strategist, or to critique, design, improve, or explain product flows, apps, dashboards, onboarding, activation, retention, monetization, user research, metrics, experiments, PRDs, product briefs, wireframes, prototypes, case studies, portfolio narratives, or design recommendations grounded in evidence.",
       "category": "Research and product UX",
@@ -2203,6 +2427,20 @@
       "starter": false,
       "added_in": "earlier",
       "sha256": "ae43679fcd6581034ebd078cc18adf489bb84f40e9cfef617c1ce65a6a30b5d5"
+    },
+    {
+      "name": "frame-interpolation",
+      "description": "Raise a clip's frame rate (e.g. 24 to 48/60 fps, or smooth slow motion) with open-weights FILM frame interpolation in ComfyUI. Use for slow-mo beats or to match a delivery frame rate.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/frame-interpolation",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "68d08ff6e164545300ebfaad34f918b6c438ddffb14581b4edafccd4b9289690"
     },
     {
       "name": "framer-motion",
@@ -2330,6 +2568,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "e16d4862c08cd5babf88e3844ff28e8498d62ade6f0a1ec462844454951e2a93"
+    },
+    {
+      "name": "google-colab-runner",
+      "description": "Run video-director productions on Google Colab. It packages a manifest into a self-contained Google Colab bundle (a generated .ipynb that installs ComfyUI and custom nodes at pinned commits, downloads the open-weights models with the user's own Hugging Face token from Google Colab secrets, renders every shot, detects the GPU tier and collects outputs to Drive or a zip), or it lets the director drive a running Google Colab ComfyUI through a tunnel URL with a compute-unit estimate, the spend gate, a hard cap, drop-and-resume and teardown. Use it when the user has no local GPU, or asks to run on Google Colab.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/google-colab-runner",
+      "dependencies": [
+        "Google Colab",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "7e7650f8c099ff436cef896cbdc0f51d775b39a83e900fe062fb9e82f752acdf"
     },
     {
       "name": "google-design",
@@ -2917,6 +3169,34 @@
       "sha256": "5d6a9efd83ef6a50b61960daa0d7ae556aba74080b77323159742797ddfcd1da"
     },
     {
+      "name": "image-edit",
+      "description": "Edit a still with open-weights Qwen-Image-Edit in ComfyUI - instruction edits, new camera angles, push-in, coverage close-ups, relighting, and outpainting to a new aspect. Use for chat edits on keyframes and to build coverage from one master shot.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/image-edit",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "134038ab388691675dc6bea563d840cda1943118a46f96830aa889ed6a79cdfb"
+    },
+    {
+      "name": "image-to-3d",
+      "description": "Turn a still (or 4 views) into a GLB mesh with open-weights TRELLIS.2 or Pixal3D in ComfyUI. Use for previs props, set pieces and turnaround references.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/image-to-3d",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "2fc13b7f0009a5d047c6c0908423326bd09fb6aa1ea5128d5da1e0154a830c44"
+    },
+    {
       "name": "image-to-code",
       "description": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.",
       "category": "Brand and graphics",
@@ -3146,6 +3426,20 @@
       "sha256": "4018feed192d635a4ffb3b9248c222e41d1e4616dc47887bc9f0ea37be1d059b"
     },
     {
+      "name": "lip-sync",
+      "description": "Make a character speak or sing to an audio track with open weights in ComfyUI - talking shot from a photo + audio (LTX-2.3), re-dub an existing video (LTX-2.3 IC-LoRA lipdub), or low-VRAM singing/talking (Wan 2.1 + InfiniteTalk). Use for dialogue, presenters and music-video performance.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/lip-sync",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "5bbee828a8aacf62cd6f953294a4fb4630fe36773853ac4758713d5b74b855f1"
+    },
+    {
       "name": "logo-creator",
       "description": "Create, refine, and package logos, brand marks, app icons, favicons, mascots, emblems, monograms, and wordmarks using available image generation tools, design critique, iteration galleries, and optional raster cleanup scripts. Use when the user asks to design a logo or visual identity mark, generate logo concepts, improve an existing logo, prepare logo assets, or compare logo directions.",
       "category": "Brand and graphics",
@@ -3160,6 +3454,20 @@
       "sha256": "aa665528498de490f20ba801cd0e48ae667563de0ae12c3f6d189abb905f828a"
     },
     {
+      "name": "lora-training",
+      "description": "Train a LoRA (character, product, style or motion) for an open-weights image or video model with ostris/ai-toolkit, behind a hard human approval gate on the dataset. Use for \"train a LoRA of my product\", \"make a style LoRA\", \"teach the model this character\". Nothing trains until the user approves the dataset.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/lora-training",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "a7001b5e9501b9211a3125caf492387749e5f296ecab923ad718eb0651260894"
+    },
+    {
       "name": "lottie-animation",
       "description": "For design and frontend tasks: This skill should be used when the user asks to \"add a Lottie animation\", \"play a .lottie or .json animation\", \"integrate a Bodymovin/After Effects animation on web or mobile\", \"control Lottie playback / segments\", \"make a scroll-driven Lottie\", \"recolor a Lottie at runtime\", or \"export an AE animation to Lottie\". Covers dotLottie/lottie-web integration, playback control, interactivity, theming, and the AE export checklist.",
       "category": "Motion and video",
@@ -3172,6 +3480,34 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "17ef97b6c0f5380aaaed5899b624d5cba4ec4a5adcb67c7444fb31164210279f"
+    },
+    {
+      "name": "ltx-iclora-utils",
+      "description": "LTX-2.3/2.5 IC-LoRA and LoRA utility graphs: motion transfer from a reference clip, motion-guided i2v, LTX-2.5 effects, plus official templates for subtitle and watermark removal, archival restoration, style transitions, generic IC-LoRA and ID-LoRA (identity). Use for clip-in, clip-out repair and effects on LTX.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/ltx-iclora-utils",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "1cfaec9d796f344ec68736f154c1adeabfa9127be13d112d5f0789cb16b7a5c1"
+    },
+    {
+      "name": "ltx25-image-to-video",
+      "description": "Animate a still into a shot with open-weights LTX-2.5 in ComfyUI (image-to-video with optional last frame, or text-to-video), including LTX's native audio latent. Use after a keyframe passes still-qa.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/ltx25-image-to-video",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "0decb864ddd6b72bd8d9633515ea42278518ee9cc7a32cd6c8a8b3cdf00861c9"
     },
     {
       "name": "make-interfaces-feel-better",
@@ -3418,6 +3754,51 @@
       "sha256": "539eb5a3f4b5d0e6b8a54fdd67110a4f42a710fcc4599b90411efb1d332f2a9b"
     },
     {
+      "name": "motionmaxxing",
+      "description": "Direct and build professional motion-graphics films (launch videos, product promos, feature reveals, brand stings, kinetic-type pieces, social ads, CTAs) that read as made by a senior motion designer, not AI slop. Finds an idea only this brand could own (from its logo, control, material, verb, voice), builds a world for it (ground, light, depth, texture, 3D or generated image surfaces for the hero moment), then builds with a seek-safe GSAP runtime driven by curves measured frame by frame from 53 professional recreations, and reviews its own render honestly with scripted gates (look.py, lint.mjs) instead of self-certifying. Given a website URL it captures the brand (colours, fonts, official logo, copy, screenshots); with an ElevenLabs key it writes and voices the script, scores it, and cuts picture and sound together. Use for any request to make, plan, storyboard, fix or critique a motion graphic or promo video, in HyperFrames or plain HTML.",
+      "category": "Motion and video",
+      "source": "Tejashmakwana/motionmaxxing",
+      "source_url": "https://github.com/Tejashmakwana/motionmaxxing/tree/8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+      "dependencies": [
+        "Node.js",
+        "Python",
+        "FFmpeg",
+        "GSAP 3.12.5",
+        "Optional Chromium and ElevenLabs"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "5cd389776675f5efa3b6e92c9db731520dcfa05ffd38e6681e27c9b38a16015c"
+    },
+    {
+      "name": "multi-gpu-dispatch",
+      "description": "Spread a production across several GPUs or ComfyUI servers: round-robin shots across server URLs with a stdlib dispatcher, or install ComfyUI-Distributed (parallel workers and tiles) or raylight (split one large model across GPUs with FSDP/xDiT). Use when one GPU is too slow or too small for the plan.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/multi-gpu-dispatch",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "4d78e41d31d7096f8cffcfe13eb925fdbfd9d8cba7fd5f98d62b76492b7a1bbf"
+    },
+    {
+      "name": "music-sfx",
+      "description": "Generate music beds, songs and sound effects with open-weights ACE-Step 1.5, Stable Audio Open / Stable Audio 3 and MiniMax Music 3 in ComfyUI, using model-specific prompt rules. Use for score, stingers, ambience and foley.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/music-sfx",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "940a64fb419eed69c35f2433e27e8903842e8c197324ad5cffcd7e8389629ccd"
+    },
+    {
       "name": "my-portfolio",
       "description": "Create or update portfolio case studies as concise product-design trailers, especially in Figma. Use when asked to make a case study, portfolio story, product design presentation, Figma portfolio page, metric-led UX narrative, onboarding/dropoff/activation/retention story, or \"wanna know how we did it\" teaser using analytics, user story, solution process, empty design screens, and impact metrics.",
       "category": "Existing collection",
@@ -3484,6 +3865,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "01b18bc7b5bd7b25aff2cdf43eaeb0906986592ed89c5203498e657eb53cf31c"
+    },
+    {
+      "name": "one-take-vfx",
+      "description": "Add a stylised VFX effect to an existing clip in one pass (set-on-fire, disintegrate, time-freeze, hologram, portal, rain-stop, levitate, aurora trails, liquid chrome, neon wireframe, particle bloom, slow-mo debris) with open-weights LTX IC-LoRA union control and Kainotomic's preset node. Use for hero moments and title beats.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/one-take-vfx",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "72efff1515fa361a5bdc0adb286fd11aa69eebaec2b358724bf2274b98c0a094"
     },
     {
       "name": "page-transition-animation",
@@ -3615,6 +4010,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "94a4678375879b6da783558c99b905c03019018308b4ee1c6258f2e5268cb2d4"
+    },
+    {
+      "name": "previs-control-passes",
+      "description": "Block a shot in 3D and export deterministic control passes (OpenPose skeleton MP4, depth MP4, subject alpha, 4x4 camera matrices, 24 fps previs) from ComfyUI Motion Previs Studio, then feed them to control-to-video or camera-control. Also applies its verified template-binding format to ComfyUI API graphs. Use when blocking and camera must be designed before generation.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/previs-control-passes",
+      "dependencies": [
+        "Python",
+        "FFmpeg"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "65e2b6861deaf05f95faed9a098c4bfc7725498b9fb5840d914c819bf106751e"
     },
     {
       "name": "pricing-page",
@@ -4013,6 +4422,21 @@
       "sha256": "3c232b0b1ef92462e294d9a6e424ea1879505ba812410a90b9354436713eab03"
     },
     {
+      "name": "real-sound",
+      "description": "Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroughs, logo stings, explainers, trailers and animated shorts made with Remotion, HyperFrames, three.js, GSAP or any renderer. Use this whenever a video or animation needs sound design, SFX, foley, ambience, music, a soundtrack, a score, UI click / whoosh / riser / impact / logo-sting sounds, or a music edit to picture; whenever a synthesized or \"random\" sounding soundtrack must be replaced with real recordings; or when the user asks to source, license, credit, mix, master, critique or mux audio for a film. It covers cue lists from the picture, sourcing from Freesound / Mixkit / composer libraries with licence checks, a music edit at bar lines, a JSON sound design rendered by a deterministic mixer, measured QA (clicks, masking, harshness, sync, loudness) plus earshot listening, a multi-agent critique, mastering, credits and the mux.",
+      "category": "Motion and video",
+      "source": "Leonxlnx/earshot",
+      "source_url": "https://github.com/Leonxlnx/earshot/tree/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/skills/real-sound",
+      "dependencies": [
+        "Earshot",
+        "Python",
+        "FFmpeg"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "f70a5a979846b15310bed283f2bbc561248686e259106c9ecb57d1af26a77f76"
+    },
+    {
       "name": "reconcile-paper-sync",
       "description": "For design and frontend tasks: Use when a built app that was derived from a Paper design looks \"slightly off\" versus the design, or to verify a Paper-to-code implementation against its source. Covers using a local paper-sync project as the canonical oracle, porting the real fonts, extracting exact type/color/spacing values from canonical frames, and screenshot-diffing the running app against the paper-sync `?preview#frame` render.",
       "category": "UI and frontend design",
@@ -4074,6 +4498,20 @@
       "sha256": "4997c9e7313927a1b14bf49cca2e3ba101af46c90c12d1f0e06b3f5b9c7eb6c9"
     },
     {
+      "name": "reframe-aspect",
+      "description": "Reframe a finished clip to another aspect ratio (16:9 to 9:16, 1:1, 4:5) by outpainting video with an open-weights LTX-2.3 IC-LoRA in ComfyUI, instead of cropping. Use for multi-platform deliveries.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/reframe-aspect",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "9ce75a1c73586439d1cae64b4ed0ac3d3fe4d164b43cd6cc9f7a3f69301cf6a5"
+    },
+    {
       "name": "regards-art-direction",
       "description": "For design and frontend tasks: Art direction for websites from live research on regards.design, a hand-picked index of real website sections searchable by look. A fork of tasteskill v2 (MIT, Leonxlnx) that keeps its inventory, idea test, open-collection pictures, real-browser inspector and look-and-fix loop, and replaces the deal of 20 fixed directions with a search of real sections for this one brief. Use it whenever you design, redesign, restyle, polish or review a landing page, marketing site, portfolio, product page, one-pager, hero or any public-facing web page, in any stack, and when the user says a page looks generic, templated, \"AI-made\" or like every other site. Needs the regards.design MCP server for the research step. Not for dashboards or app screens.",
       "category": "Research and product UX",
@@ -4087,6 +4525,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "7c69a9fa9b3c730292bb72ea2a5d41ffdc4dfa8ae07ec3905a408ffbe601445c"
+    },
+    {
+      "name": "relighting",
+      "description": "Relight a still (change light direction, colour, time of day, or match a plate) with open-weights models: Qwen-Image-Edit 2509 relight, FLUX.2 Klein + normal-map lights (motionfield), or the Comfy-Org portrait relighting template. Stills only; animate afterwards with image-to-video. Use before video when lighting must match across shots.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/relighting",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "3e981c3da32ed8b33b5b5d3b83893a71c68f439dd239da25233fd57ce9813b45"
     },
     {
       "name": "remediate",
@@ -4271,6 +4723,20 @@
       "sha256": "95685ad25e1db70ac6529dae3813ef38dcee7ebaba39e22b0994f38260e06083"
     },
     {
+      "name": "restyle",
+      "description": "Restyle or re-motion an existing clip with open-weights LTX (IC-LoRA depth/union control restyle, or LTX-2.5 motion guide from a reference video). Use when the user wants a clip redone in a new look while keeping its motion.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/restyle",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "da334c685524ab8efa7ecde71ca6202a5fe80ec0c1e9aff4a9b6a80254ebb462"
+    },
+    {
       "name": "review-animations",
       "description": "For design and frontend tasks: Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
       "category": "Motion and video",
@@ -4332,6 +4798,45 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "832fdb45e458647f2f336f6c547739470962cbdceeeaba8b4a81b8c02a89abac"
+    },
+    {
+      "name": "shot-planning",
+      "description": "Staged preproduction from a sentence or script to a locked shot list - beats, shots with camera/duration/narration, per-shot prompts, cost and time estimate - with human approval gates and no auto-spend. Use before generating any film, ad or episode.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/shot-planning",
+      "dependencies": [],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "6edf41a9d3978dbddc03bfd46b8f78ca44916bb5ed98d790bd92a895df0204e8"
+    },
+    {
+      "name": "shot-qc",
+      "description": "Model-free quality control for rendered shots and final cuts using ffprobe/ffmpeg measurements: duration, aspect, audio present, frozen frames, black frames, hard-cut count, flicker, soft (blurry) frames and clipped highlights/shadows, with a 0-100 score. Use after every video render and before delivery; numbers override VLM descriptions.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/shot-qc",
+      "dependencies": [
+        "FFmpeg",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "fb64e275b1c43624b24b440de5019cafba3ca3562ab564315a0632595d98c5b0"
+    },
+    {
+      "name": "shot-transitions",
+      "description": "Generate a bridging transition clip between two shots (first-frame/last-frame video) with open-weights LTX-2.5 or LTX-2.3 transition LoRA via Seam's graphs, with an optional VLM that describes both frames to write the transition prompt. Use for match cuts, morphs and seamless scene changes.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/shot-transitions",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "34a657b9d96a979fa5b96b1690d6527cdded241213b73c5b86c1ccae7ccfb2d2"
     },
     {
       "name": "show-me",
@@ -4505,6 +5010,19 @@
       "sha256": "3937a5ff783d1b1f104c68b2719538c46f7e46640bda78685aad77c0d1b4af78"
     },
     {
+      "name": "still-qa",
+      "description": "Judge loop for generated stills and video frames using an open-weights vision-language model (e.g. Qwen2.5-VL/Qwen3-VL via an OpenAI-compatible local server) - score prompt match, identity, artifacts, composition and style, then retry once with a concrete fix. Use after every keyframe and before image-to-video.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/still-qa",
+      "dependencies": [
+        "Vision-language model"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "a356f063beb6a3c56785e3826ec67b7a70a216a3892344903241462d363212e7"
+    },
+    {
       "name": "stitch-design-taste",
       "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance.",
       "category": "Motion and video",
@@ -4529,6 +5047,31 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "23edfd2e39b592293b8ef8fa15f73bec03212cdec52d2fcb0a59c68264e1b6d9"
+    },
+    {
+      "name": "story-bible",
+      "description": "Write and maintain a story bible - logline, cast sheets with locked visual descriptors, locations, props, style/LUT, voice - that every prompt, shot and check reads from. Use at the start of any film, series or ad, and whenever a character, look or location changes.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/story-bible",
+      "dependencies": [],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "9e2b214f1dc8038fe84e6899a9ebc0125f1926dced342ab9bb0b6a631712cdb9"
+    },
+    {
+      "name": "subtitles-captions",
+      "description": "Make captions and subtitles - SRT/ASS from the shot plan's narration timing or from Whisper ASR (open weights, local ComfyUI node), then burn them in or ship a sidecar with ffmpeg. Use for every film with speech or lyrics, and for accessibility deliveries.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/subtitles-captions",
+      "dependencies": [
+        "FFmpeg",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "ec8e18146e2cee53be7bf9a317c98bf6a7e2ee9b860b2030aa32adb5854f9d4b"
     },
     {
       "name": "subtractive-design",
@@ -5366,6 +5909,21 @@
       "sha256": "0277a7bd017ea884601c697dce27b95e197a7809f6bf19999dae3a56d1bfa1f4"
     },
     {
+      "name": "video-director",
+      "description": "Top-level orchestrator that turns a one-line video idea into a finished short (story short, product spot, music-video snippet) on ComfyUI (local, Google Colab or Comfy Cloud) using only open-weights models. It does brief intake with defaults, a preflight and budget check that picks a draft, standard or max tier, then story bible and timed shot plan, stills first with a QA judge loop, image-to-video, continuity checks, voiceover, music and SFX, assembly with captions and exports, and a self-critique report. It keeps one resumable JSON manifest of every prompt, seed, model and cost. Use it when the user asks to \"make a video\", a short film, an ad or a music video, end to end.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/video-director",
+      "dependencies": [
+        "Python",
+        "FFmpeg",
+        "Optional ComfyUI"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "252ec15948a00a142dbdea72494a4906b47edf410de468a8d3f61e0df3b19391"
+    },
+    {
       "name": "video-generator",
       "description": "AI video production workflow using Remotion. Use when creating videos, short films, commercials, product demos, social media videos, animated explainers, promotional videos, or any programmatic motion graphics content. Produces polished motion graphics rather than slideshow-style decks.",
       "category": "Motion and video",
@@ -5377,6 +5935,20 @@
       "starter": false,
       "added_in": "earlier",
       "sha256": "1862669e05930a9c78acb555b47fedca735a9a2c9864bd13794014a1114d75a3"
+    },
+    {
+      "name": "video-inpaint-remove",
+      "description": "Remove or replace an object in a video using a mask, with open-weights Wan 2.1 VACE or LTX-2.3 in-painting in ComfyUI (tracked mask, feathering, original pixels kept outside the mask). Use to clean props, logos, rigs or artifacts from a take.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/video-inpaint-remove",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "e9fc036266080c829a141b71782c409f71e332b02efe9f5f64f482bece2573f1"
     },
     {
       "name": "video-interaction-mapper",
@@ -5411,6 +5983,20 @@
       "sha256": "4d2a43661a927c1ea595f58c27afb804c21d365cd41701d0fc72840e9093fc5e"
     },
     {
+      "name": "video-upscale",
+      "description": "Upscale and restore generated video or stills with open-weights SeedVR2 in ComfyUI (one-step diffusion restoration). Use after shots are approved and before film-assembly, or to sharpen a keyframe.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/video-upscale",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "d3ea08b3162a3491272ea22b5a1e3ff19fff90fe8f49ae815fb3591394403bb3"
+    },
+    {
       "name": "visual-design",
       "description": "Art direction and visual design for brand graphics, posters, campaigns, editorial, packaging, illustrations, and interface aesthetics. Use to choose or translate an art movement into a coherent visual system, develop a concept, refine composition, typography and colour, or critique a rendered design. Applies to requests such as Pop Art, Modernism, Cubism, or preserving aesthetic taste across styles. Does not replace product research, interaction design, implementation tools, or an established brand system.",
       "category": "Research and product UX",
@@ -5436,6 +6022,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "099d33723cb53a64be822f748ed38e451da4cf586804c57c8792bc86f51627cd"
+    },
+    {
+      "name": "voiceover",
+      "description": "Narration and voice-over with open-weights Chatterbox Multilingual TTS (23 languages, optional voice reference) in ComfyUI, following one-voice narration rules. Use for film narration, explainer VO and character lines.",
+      "category": "Motion and video",
+      "source": "mojomast/open-higgsfield-skills",
+      "source_url": "https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/voiceover",
+      "dependencies": [
+        "ComfyUI",
+        "Python"
+      ],
+      "starter": false,
+      "added_in": "0.7.0",
+      "sha256": "7d6bb34c0176460e108ecedb879e3e7cf4d926369c26a078c6b89bd92745e53b"
     },
     {
       "name": "vue",

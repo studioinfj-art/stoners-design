@@ -32,3 +32,10 @@ Before public marketplace submission, the owner should confirm redistribution pe
 The expanded collection includes public UI Skills catalogue imports and design-related plugin instruction exports. `skill-catalog.json` records each imported folder's source identifier and upstream URL when present. Per-skill `catalog-provenance.json`, licence files and original attributions are preserved. Catalogue provenance is not a new licence grant; upstream terms continue to govern those files. The large Microsoft Design source-page media/font bundle remains excluded, as in the previous public build.
 
 Skills copied from Figma, Designly, Adobe, Mobbin, HeyGen, Higgsfield, Sites, Vixnode and other plugin packages retain their original terms and tool requirements. Their availability as local instructions does not transfer service access or imply endorsement.
+
+## November 29 motion and video sources
+
+- Open Higgsfield Skills by Kyle Durepos is MIT licensed. Copied workflows, node packs, and supporting resources carry their own terms. Each imported skill includes its applicable notices and license files. The [complete upstream notices](skills/video-director/upstream/THIRD_PARTY_LICENSES.md) are available with Video Director.
+- Cinematic Film by exploraX, 3Dviz Pro Max, and Earshot and Real Sound are MIT licensed. Their original license texts accompany the skill files.
+- Motionmaxxing by Tejas Makwana uses Apache-2.0 for the original work. The bundled Three.js, opentype.js and Inter files retain their own terms as described in its [NOTICE](skills/motionmaxxing/NOTICE). Install GSAP separately under its own terms. The showcase videos and studies are available upstream.
+- The Design Campus practice notes are original summaries and exercises with source links.

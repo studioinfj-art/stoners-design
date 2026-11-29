@@ -94,6 +94,10 @@ Use for deciding system scope, production readiness, and decision governance. Re
 
 Use for composing text roles, separating component properties and states, and testing primitives in complete screens. Read [the course fieldnotes](references/pablo-stanley-course-fieldnotes.md). The reference includes all lesson text, full video narration, sampled demonstrations, and PDF review. Review coverage and evidence limits are explicit in the reference.
 
+## Design Campus component practice
+
+For component boundaries, properties versus slots, and checking the impact of library changes, read [Design Campus practice](references/design-campus-components.md). It includes source timestamps, current documentation checks, and exercises that test propagation without detaching instances. Use it when those decisions arise, not as a reason to rebuild an existing system.
+
 ## Saved design resource library
 
 For task-relevant references, complementary skills and the UI Skills catalog MCP, read [the design resource library](../design-resource-library/SKILL.md). Select only resources that help the current task, preserve the project guidelines, and apply its visual-hygiene checks to the rendered result.

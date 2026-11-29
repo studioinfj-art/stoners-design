@@ -88,6 +88,10 @@ Never park a critical action where resizing, zoom or scrolling clips it. Keep it
 | `translateX` or `background-position: left` on mirrored UI | A `[dir="rtl"]` override; neither has a logical form |
 | Sticky header with no `scroll-padding-block-start` | Set it to the header height |
 
+## Design Campus responsive practice
+
+For Figma sizing decisions, narrow desktop failures, and responsive handoff contracts, read [the source-linked practice notes](design-campus-responsive.md). They distinguish content sizing, anchoring and structural changes, and qualify the tutorials' example dimensions.
+
 ## Reporting
 
 **Severity.** `HIGH` blocks content or an action at a supported viewport. Clipping or overlap at 320px width or 200% zoom is always `HIGH`, as is truncated content with no way to the full value. So is content past a scroll edge or behind a disclosure with no visible cue. `MEDIUM` harms hierarchy, reading order or adaptability. `LOW` is isolated alignment or spacing polish.

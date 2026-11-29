@@ -2,13 +2,15 @@
 
 # Stoner's Design
 
-430 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
+473 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
 
 The repository combines the open `SKILL.md` format with native manifests for Codex, Claude Code, Gemini CLI, GitHub Copilot CLI, and compatible Cursor workflows. It also includes a dependency-free MCP server for clients that support Streamable HTTP or stdio.
 
-## November 2026 update
+## November 29, 2026 update
 
-367 additions bring the collection to 430 skills. The update expands accessibility, typography, colours, layout, visual critique, Figma systems, UX research, motion, branding, illustration, 3D and frontend craft. Existing skills are retained. Browse the [full catalogue](SKILLS.md) or the [machine-readable source index](skill-catalog.json).
+Version 0.7.0 adds 43 skills for email design, 3D visualization, and motion and video production. It also adds Figma practice notes to six existing skills covering components, responsive layout, themes, motion, prototype review, and resource selection. Browse the [full catalogue](SKILLS.md) or the [machine-readable source index](skill-catalog.json).
+
+Start with [Email Design](skills/email-design/SKILL.md), [Video Director](skills/video-director/SKILL.md), [Cinematic Film](skills/cinematic-film/SKILL.md), [3Dviz Pro Max](skills/3dviz-pro-max/SKILL.md), [Motionmaxxing](skills/motionmaxxing/SKILL.md), or [Earshot](skills/earshot/SKILL.md). For Lemo Opuscar styles and the newer Remotion Elements and Remotion License instructions, use their upstream distributions. [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [Remotion skills](https://github.com/remotion-dev/skills)
 
 The Claude and Codex marketplace packages carry the same collection. For a smaller start, use the 13-skill starter installer below. Source variants are preserved, so choose the relevant skills for a task instead of applying every style together.
 

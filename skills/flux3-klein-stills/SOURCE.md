@@ -1,0 +1,7 @@
+# Source and licenses
+
+Imported from [Open Higgsfield Skills](https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/flux3-klein-stills). Original instructions and scripts are MIT licensed by Kyle Durepos. For copied files and runtime model terms, see the [upstream license index](https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/THIRD_PARTY_LICENSES.md).
+
+| Skill | Upstream | Author | License | Copied material | Model terms |
+| --- | --- | --- | --- | --- | --- |
+| `flux3-klein-stills` | [DashDashDesign/Kara](https://github.com/DashDashDesign/Kara/tree/1cd4dda7fbc5f052c4f432e2ebc2168938fa989e)<br>[Niutonian/Comfyui_Darius_OS](https://github.com/Niutonian/Comfyui_Darius_OS/tree/6a3695141d05a5c9e8b39045d1b0e9cbe2f6bb98)<br>[jtydhr88/ComfyArt](https://github.com/jtydhr88/ComfyArt/tree/13396a8c160cd7950ab7365393475973090b69c1)<br>[Editorenbici/leafreel](https://github.com/Editorenbici/leafreel/tree/3578904f500eafb3d38d110351420287bf23d2b2) | Greg Stern (@DashDashDesign)<br>Niutonian and Darius contributors (@Niutonian)<br>Terry Jia (@jtydhr88)<br>Patricio Bustos (@Editorenbici) and LeafReel contributors | MIT<br>0BSD<br>MIT<br>Apache-2.0 (NOTICE included) | FLUX 3 Klein t2i workflow<br>FLUX 3 Klein template workflow<br>FLUX.2 Klein 9B + FLUX 3 Klein distilled workflows<br>lean FLUX.2 Klein workflow | FLUX 3 Klein: UNVERIFIED; FLUX.2 Klein 4B: Apache-2.0 (unverified); FLUX.2 Klein 9B: FLUX Non-Commercial (unverified) |

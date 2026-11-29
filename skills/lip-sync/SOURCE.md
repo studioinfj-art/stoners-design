@@ -1,0 +1,7 @@
+# Source and licenses
+
+Imported from [Open Higgsfield Skills](https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/skills/lip-sync). Original instructions and scripts are MIT licensed by Kyle Durepos. For copied files and runtime model terms, see the [upstream license index](https://github.com/mojomast/open-higgsfield-skills/tree/5a1a2d492540d349a2d84d413e4b71f88aa94519/THIRD_PARTY_LICENSES.md).
+
+| Skill | Upstream | Author | License | Copied material | Model terms |
+| --- | --- | --- | --- | --- | --- |
+| `lip-sync` | [rossaai/rosesfield](https://github.com/rossaai/rosesfield/tree/8dfb486183ef892cde322cc3fbc26a22b998dca1)<br>[apsolut/one-shot-multicam](https://github.com/apsolut/one-shot-multicam/tree/057ab701e4867b1ff44ef54571d5e98deec01c99)<br>[A-Nobody4980/lip-service](https://github.com/A-Nobody4980/lip-service/tree/747cdb7511cf7535a81783c387b1acefc7924660) | ROSSA AI, LLC and Rosesfield contributors (@rossaai); graphs partly follow Comfy-Org/workflow_templates (MIT, Comfy Org)<br>Aleksandar Perisic (@apsolut)<br>A. Nobody JLN (@A-Nobody4980) | MIT<br>MIT<br>MIT | LTX-2.3 photo lip-sync workflow + README<br>LTX-2.3 IC-LoRA lip-dub workflow<br>Wan 2.1 InfiniteTalk workflow | LTX-2 Community License (not OSI); Gemma Terms (unverified); Wan 2.1: Apache-2.0 (unverified); InfiniteTalk: UNVERIFIED; syncnet weights (research-only): excluded |
