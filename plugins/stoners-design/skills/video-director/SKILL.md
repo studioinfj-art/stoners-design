@@ -21,7 +21,9 @@ Hard rules:
 
 ## Choose the production route
 
-For a narrated diagram, software explainer or evidence walkthrough, use [Cinematic Film](../cinematic-film/SKILL.md) when a code-rendered sequence fits the brief. Check its local dependencies and use narration timing to place animation and captions. For filmed or model-generated shots, follow the ComfyUI route below. Use [3Dviz Pro Max](../3dviz-pro-max/SKILL.md) for a custom 3D scene and [Earshot](../earshot/SKILL.md) for interface cues and local sound effects.
+For an edit of supplied footage, start with [Reference Video Editor](../reference-video-editor/SKILL.md) when available. Preserve the source clips and match the brief or reference cut. Use this generation pipeline only for shots that the brief calls for creating.
+
+For a narrated diagram, software explainer or evidence walkthrough, use [Cinematic Film](../cinematic-film/SKILL.md) when a code-rendered sequence fits the brief. Check its local dependencies and use narration timing to place animation and captions. For model-generated shots, follow the ComfyUI route below. Use [3Dviz Pro Max](../3dviz-pro-max/SKILL.md) for a custom 3D scene and [Earshot](../earshot/SKILL.md) for interface cues and local sound effects.
 
 ## Files
 | path | what |

@@ -1,6 +1,6 @@
 {
   "name": "stoners-design-mcp",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "description": "Dependency-free MCP server for the Stoner's Design skill collection",

@@ -39,3 +39,11 @@ Skills copied from Figma, Designly, Adobe, Mobbin, HeyGen, Higgsfield, Sites, Vi
 - Cinematic Film by exploraX, 3Dviz Pro Max, and Earshot and Real Sound are MIT licensed. Their original license texts accompany the skill files.
 - Motionmaxxing by Tejas Makwana uses Apache-2.0 for the original work. The bundled Three.js, opentype.js and Inter files retain their own terms as described in its [NOTICE](skills/motionmaxxing/NOTICE). Install GSAP separately under its own terms. The showcase videos and studies are available upstream.
 - The Design Campus practice notes are original summaries and exercises with source links.
+
+## December 13 art direction and video sources
+
+- Creative Art Direction is an original guide with [campaign credits, public teaching examples and research](skills/creative-art-direction/references/cases.md). No third-party campaign artwork or private reference collection is included.
+- Reference Video Editor is a local workflow. Its transcription helper uses separately installed faster-whisper and model files.
+- FFmpeg Essentials, Captions and Subtitles, Audio Mixing, Platform Export and Video QA adapt [agents-video-editing-skills](https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932). Each skill carries the upstream MIT license, Digital Samba notice and a summary of changes.
+- Edit Premiere Project adapts [Premiere Pro MCP](https://github.com/leancoderkavy/premiere-pro-mcp/tree/7ebfd7f8e2b934d08ee34597ac662c6eea2f3a34) under its [MIT license](skills/edit-premiere-project/LICENSE). The Adobe host and the bridge require separate setup.
+- Video Edit adapts [Yerins Abraham’s toolkit](https://github.com/yerinsabraham/video-edit-skill/tree/fe3b1981a99dac66b71f40823c5f3e8b856cbdcd) under [Apache 2.0](skills/video-edit/LICENSE). See the [notice](skills/video-edit/NOTICE) and bundled [font licenses](skills/video-edit/shared/assets/fonts/) for the SIL Open Font License terms.

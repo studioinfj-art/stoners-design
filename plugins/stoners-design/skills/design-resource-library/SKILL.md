@@ -19,6 +19,7 @@ Use this library to choose resources that advance the current design task. Start
 
 | Need | Library and skill search |
 | --- | --- |
+| Campaign concepts, ads and key visuals | Use `creative-art-direction` for visual metaphors, semantic compounding, production and review. Start with the product benefit and test what the image communicates without copy. |
 | Product flows and patterns | Mobbin; `Inspiration`; existing product-design and ui-design skills |
 | Landing pages and visual direction | Curated Design, Awwwards, Godly, Minimal Gallery, Supahero; `visual`, `taste`, `landing-page` |
 | Components | Component Gallery, shadcn/ui, 21st.dev, Motion Primitives, React Bits, Fancy Components; `systems`, `interaction` |
@@ -29,7 +30,8 @@ Use this library to choose resources that advance the current design task. Start
 | Feedback collection | Remediate; the installed remediate skill, after choosing an appropriate destination within the task's scope |
 | Design systems | `create-design-md`, token skills, component contracts and existing design-system skill |
 | 3D and shaders | Three.js resources, Spline, Blender and relevant `3d`/`threejs` skills |
-| Video | Existing motion/video tools; use HyperFrames or Remotion only if appropriate to the requested production workflow |
+| Editing supplied footage | Start with `reference-video-editor` for a brief or reference cut. Use `video-edit` only for an explicit talking-head template request. Check the Adobe host before using `edit-premiere-project`. |
+| New videos and graphics | Use `video-director` for generated shots. Consider HyperFrames or Remotion when the brief calls for motion graphics. |
 | Marketing email layouts | `email-design`; inbox constraints, image blocking, mobile layout and handoff |
 | Design judgment | UI Land interviews and `references/source-lessons.md` |
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Art Direction"
+  short_description: "Turn campaign ideas into distinctive key visuals"
+  default_prompt: "Use $creative-art-direction to turn my campaign brief into an original visual idea and test what the image communicates without copy."

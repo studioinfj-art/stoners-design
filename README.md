@@ -2,13 +2,23 @@
 
 # Stoner's Design
 
-473 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
+482 design skills. One portable collection for product thinking, UX, visual design, Figma, frontend craft, motion, branding, and portfolio storytelling.
 
 The repository combines the open `SKILL.md` format with native manifests for Codex, Claude Code, Gemini CLI, GitHub Copilot CLI, and compatible Cursor workflows. It also includes a dependency-free MCP server for clients that support Streamable HTTP or stdio.
 
+## December 13, 2026 update
+
+Version 0.8.0 adds nine skills for campaign art direction and video editing. Browse the [skill catalogue](SKILLS.md) or [source index](skill-catalog.json).
+
+- **Develop a campaign.** [Creative Art Direction](skills/creative-art-direction/SKILL.md) turns a product benefit into a key visual. Explore [five visual techniques](skills/creative-art-direction/references/technique-map.md) and test which part of the message disappears when you remove a detail.
+- **Edit supplied footage.** [Reference Video Editor](skills/reference-video-editor/SKILL.md) starts with raw clips and a brief or reference cut. Use [FFmpeg Essentials](skills/ffmpeg-essentials/SKILL.md), [Captions and Subtitles](skills/captions-subtitles/SKILL.md), [Audio Mixing](skills/audio-mixing/SKILL.md), [Platform Export](skills/platform-export/SKILL.md) and [Video QA](skills/video-qa/SKILL.md) as needed.
+- **Choose a specific editor.** [Edit Premiere Project](skills/edit-premiere-project/SKILL.md) requires Premiere Pro and a verified connection. [Video Edit](skills/video-edit/SKILL.md) is an optional talking-head template. Request it by name to use its styling.
+
+The installer copies the skills and their bundled files. Set up media tools, speech models, Adobe software and connectors separately. Existing installs skip folders already present. To pick up revised instructions in `design-resource-library` and `video-director`, compare the latest versions with any local customizations.
+
 ## November 29, 2026 update
 
-Version 0.7.0 adds 43 skills for email design, 3D visualization, and motion and video production. It also adds Figma practice notes to six existing skills covering components, responsive layout, themes, motion, prototype review, and resource selection. Browse the [full catalogue](SKILLS.md) or the [machine-readable source index](skill-catalog.json).
+Version 0.7.0 added 43 skills for email design, 3D visualization, and motion and video production. It also added Figma practice notes to six existing skills covering components, responsive layout, themes, motion, prototype review, and resource selection.
 
 Start with [Email Design](skills/email-design/SKILL.md), [Video Director](skills/video-director/SKILL.md), [Cinematic Film](skills/cinematic-film/SKILL.md), [3Dviz Pro Max](skills/3dviz-pro-max/SKILL.md), [Motionmaxxing](skills/motionmaxxing/SKILL.md), or [Earshot](skills/earshot/SKILL.md). For Lemo Opuscar styles and the newer Remotion Elements and Remotion License instructions, use their upstream distributions. [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [Remotion skills](https://github.com/remotion-dev/skills)
 

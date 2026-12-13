@@ -8781,5 +8781,171 @@
     "install_status": "installed",
     "installed_name": "remediate",
     "sha256": "ed7fb82237dc9194e83e207a161cb55156c73c6499f8a9024bef6d1e10232430"
+  },
+  {
+    "slug": "audio-mixing",
+    "name": "audio-mixing",
+    "installed_name": "audio-mixing",
+    "description": "Mix voiceover, background music and sound effects for video - ducking music under speech, fades, loudness normalization (LUFS), noise reduction and music selection. Use when audio sounds uneven, music overpowers speech, or the user asks to add or balance music.",
+    "topics": [
+      "video",
+      "audio",
+      "loudness"
+    ],
+    "catalog_key": "iamaanahmad/agents-video-editing-skills/audio-mixing",
+    "source": "iamaanahmad/agents-video-editing-skills",
+    "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/audio-mixing",
+    "folder": "skills/audio-mixing",
+    "installed_path": "~/.codex/skills/audio-mixing/SKILL.md",
+    "install_status": "installed",
+    "sha256": "fda282924b4ba56d7b15f78692da08118db47b6bd70e440ebf872d2829448cd0"
+  },
+  {
+    "slug": "captions-subtitles",
+    "name": "captions-subtitles",
+    "installed_name": "captions-subtitles",
+    "description": "Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper, write SRT/VTT/ASS files, style them, and hard-burn word-highlight captions for Shorts, Reels and TikTok. Use for any captioning, subtitle, transcript or accessibility request.",
+    "topics": [
+      "video",
+      "captions",
+      "accessibility"
+    ],
+    "catalog_key": "iamaanahmad/agents-video-editing-skills/captions-subtitles",
+    "source": "iamaanahmad/agents-video-editing-skills",
+    "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/captions-subtitles",
+    "folder": "skills/captions-subtitles",
+    "installed_path": "~/.codex/skills/captions-subtitles/SKILL.md",
+    "install_status": "installed",
+    "sha256": "9287c0cc42509e326ae9e46cf5bccc0f3bc17693195fc0083d6e5bb217a25db4"
+  },
+  {
+    "slug": "creative-art-direction",
+    "name": "creative-art-direction",
+    "installed_name": "creative-art-direction",
+    "description": "Create or critique campaign visuals, ad concepts, key visuals, posters, outdoor, launch imagery, brand films and social creatives. Use for conceptual art direction, turning a product benefit into a visual metaphor, semantic compounding, or studying references like the Land Rover Defender passport ad. Skip routine interface layout, ad buying and copy-only requests.",
+    "topics": [
+      "campaign",
+      "art-direction",
+      "branding",
+      "visual",
+      "advertising",
+      "semantic-compounding"
+    ],
+    "catalog_key": "local/creative-art-direction",
+    "source": "Stoner’s Design",
+    "source_url": "https://www.instagram.com/reels/DfIgFpelLLa/",
+    "folder": "skills/creative-art-direction",
+    "installed_path": "~/.codex/skills/creative-art-direction/SKILL.md",
+    "install_status": "installed",
+    "sha256": "9c6182fd79e7d835eee9dc1832689094701bb74b301c1d34c01f3a155a3984f4"
+  },
+  {
+    "slug": "edit-premiere-project",
+    "name": "edit-premiere-project",
+    "installed_name": "edit-premiere-project",
+    "description": "Inspect, edit, verify, save, and export an open Adobe Premiere Pro project through the premiere-pro MCP server. Use for rough cuts, timeline assembly or cleanup, clip and track changes, transitions and effects, dialogue or audio adjustments, captions, clip metadata and XMP, project organization, frame inspection, and delivery exports.",
+    "topics": [
+      "video",
+      "editing",
+      "premiere"
+    ],
+    "catalog_key": "leancoderkavy/premiere-pro-mcp/edit-premiere-project",
+    "source": "leancoderkavy/premiere-pro-mcp",
+    "source_url": "https://github.com/leancoderkavy/premiere-pro-mcp/tree/7ebfd7f8e2b934d08ee34597ac662c6eea2f3a34/plugins/premiere-pro/skills/edit-premiere-project",
+    "folder": "skills/edit-premiere-project",
+    "installed_path": "~/.codex/skills/edit-premiere-project/SKILL.md",
+    "install_status": "installed",
+    "sha256": "dd6b07b07695157fc2e25f637fc9d7f598d3b3de2d03abcf0b2bda424f5e5d1b"
+  },
+  {
+    "slug": "ffmpeg-essentials",
+    "name": "ffmpeg-essentials",
+    "installed_name": "ffmpeg-essentials",
+    "description": "Core FFmpeg and ffprobe recipes for trimming, joining, converting, resizing, compressing, speed changes, fades, audio extraction and GIF conversion. Use for any direct media transformation task, or when a video will not play, has odd dimensions, or is out of sync.",
+    "topics": [
+      "video",
+      "ffmpeg",
+      "conversion"
+    ],
+    "catalog_key": "iamaanahmad/agents-video-editing-skills/ffmpeg-essentials",
+    "source": "iamaanahmad/agents-video-editing-skills",
+    "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/ffmpeg-essentials",
+    "folder": "skills/ffmpeg-essentials",
+    "installed_path": "~/.codex/skills/ffmpeg-essentials/SKILL.md",
+    "install_status": "installed",
+    "sha256": "2c3bcef9fa488289107f3a15cca4af3212ca82669ec60e611123096ff0fe5239"
+  },
+  {
+    "slug": "platform-export",
+    "name": "platform-export",
+    "installed_name": "platform-export",
+    "description": "Export a finished master video for YouTube, YouTube Shorts, X/Twitter, LinkedIn, Instagram, TikTok, or website embeds with correct codec, size, loudness and aspect ratio. Use when the user asks to prepare, optimize, compress, or publish a video for a specific platform.",
+    "topics": [
+      "video",
+      "export",
+      "formats"
+    ],
+    "catalog_key": "iamaanahmad/agents-video-editing-skills/platform-export",
+    "source": "iamaanahmad/agents-video-editing-skills",
+    "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/platform-export",
+    "folder": "skills/platform-export",
+    "installed_path": "~/.codex/skills/platform-export/SKILL.md",
+    "install_status": "installed",
+    "sha256": "99b3d0a0e21d215347cd679dd0f7d68207041b8caf88267aa6d9bbfdbe07355e"
+  },
+  {
+    "slug": "reference-video-editor",
+    "name": "reference-video-editor",
+    "installed_name": "reference-video-editor",
+    "description": "Edit supplied raw footage into a finished video using a text brief, a reference video, or both. Use for pacing and reference matching, cutting, color grading, dialogue cleanup, captions and export with local Python and FFmpeg. Use Remotion for optional graphics and check Premiere connectivity before editing.",
+    "topics": [
+      "video",
+      "editing",
+      "reference",
+      "footage"
+    ],
+    "catalog_key": "local/reference-video-editor",
+    "source": "Stoner’s Design",
+    "source_url": null,
+    "folder": "skills/reference-video-editor",
+    "installed_path": "~/.codex/skills/reference-video-editor/SKILL.md",
+    "install_status": "installed",
+    "sha256": "3db453a2eb3ab502bca7d308984d19edefaef4796107f84c4e9acfb8de799471"
+  },
+  {
+    "slug": "video-edit",
+    "name": "video-edit",
+    "installed_name": "video-edit",
+    "description": "Optional talking-head toolkit for short videos. Use only when the user explicitly requests $video-edit or this specific template workflow. Ordinary footage edits and reference matching belong with reference-video-editor or video-editing.",
+    "topics": [
+      "video",
+      "talking-head",
+      "template"
+    ],
+    "catalog_key": "yerinsabraham/video-edit-skill/video-edit",
+    "source": "yerinsabraham/video-edit-skill",
+    "source_url": "https://github.com/yerinsabraham/video-edit-skill/tree/fe3b1981a99dac66b71f40823c5f3e8b856cbdcd",
+    "folder": "skills/video-edit",
+    "installed_path": "~/.codex/skills/video-edit/SKILL.md",
+    "install_status": "installed",
+    "sha256": "0705246e424f5b060dbf7d9adeb4814f8bd8c4ab1d220b332845cc8509d379f2"
+  },
+  {
+    "slug": "video-qa",
+    "name": "video-qa",
+    "installed_name": "video-qa",
+    "description": "Quality-check a rendered video before delivery - probe resolution, fps, duration, codecs, loudness and clipping, detect black frames and silence, build a contact sheet, and verify playback compatibility. Use after any render or export, or when the user says a video looks or sounds wrong.",
+    "topics": [
+      "video",
+      "review",
+      "qa"
+    ],
+    "catalog_key": "iamaanahmad/agents-video-editing-skills/video-qa",
+    "source": "iamaanahmad/agents-video-editing-skills",
+    "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/video-qa",
+    "folder": "skills/video-qa",
+    "installed_path": "~/.codex/skills/video-qa/SKILL.md",
+    "install_status": "installed",
+    "sha256": "e629a709501a6c9e46ddfb056b9b1bf7d8951cb984ed141a919dd7599a5f25ea"
   }
 ]

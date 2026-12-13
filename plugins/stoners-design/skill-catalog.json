@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "updated": "2026-11-29",
-  "count": 473,
-  "added": 43,
+  "version": "0.8.0",
+  "updated": "2026-12-13",
+  "count": 482,
+  "added": 9,
   "skills": [
     {
       "name": "12-principles-of-animation",
@@ -599,6 +599,19 @@
       "sha256": "4a08ad46c3d60fce8474b525e113f24d340708e7418f8f99ae2fb7455fb5c181"
     },
     {
+      "name": "audio-mixing",
+      "description": "Mix voiceover, background music and sound effects for video - ducking music under speech, fades, loudness normalization (LUFS), noise reduction and music selection. Use when audio sounds uneven, music overpowers speech, or the user asks to add or balance music.",
+      "category": "Motion and video",
+      "source": "iamaanahmad/agents-video-editing-skills",
+      "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/audio-mixing",
+      "dependencies": [
+        "FFmpeg"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "fda282924b4ba56d7b15f78692da08118db47b6bd70e440ebf872d2829448cd0"
+    },
+    {
       "name": "audit-design-system",
       "description": "For design and frontend tasks: Audit a Figma screen or component for design-system integration drift, including missing shared components, local overrides, and unbound tokens.",
       "category": "Figma and design systems",
@@ -1017,6 +1030,20 @@
       "sha256": "bd33bfa4696d9768c7d50f8b97ab1cb6e7b73c0df1086652006608b923d8a4e7"
     },
     {
+      "name": "captions-subtitles",
+      "description": "Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper, write SRT/VTT/ASS files, style them, and hard-burn word-highlight captions for Shorts, Reels and TikTok. Use for any captioning, subtitle, transcript or accessibility request.",
+      "category": "Motion and video",
+      "source": "iamaanahmad/agents-video-editing-skills",
+      "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/captions-subtitles",
+      "dependencies": [
+        "FFmpeg with libass for burn-in",
+        "Optional Whisper and model files"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "9287c0cc42509e326ae9e46cf5bccc0f3bc17693195fc0083d6e5bb217a25db4"
+    },
+    {
       "name": "cc-figma-component",
       "description": "For design and frontend tasks: Generate a Figma component set from a component contract. Use when the user wants to build or update a Figma component from a contract definition — e.g. 'build the Button Figma component', 'generate Figma component from contract', 'sync the Accordion to Figma', 'create component variants in Figma'. PREREQUISITE: the cc-figma-tokens skill must have been run first — Primitive and Semantic variable collections must exist in the target Figma file. Requires the figma-use and figma-generate-library skills.",
       "category": "Figma and design systems",
@@ -1313,6 +1340,17 @@
       "sha256": "f70b7f44448c8c756011b587fc9912dec1454db6e6dbd1ae375f04be46c6114e"
     },
     {
+      "name": "creative-art-direction",
+      "description": "Create or critique campaign visuals, ad concepts, key visuals, posters, outdoor, launch imagery, brand films and social creatives. Use for conceptual art direction, turning a product benefit into a visual metaphor, semantic compounding, or studying references like the Land Rover Defender passport ad. Skip routine interface layout, ad buying and copy-only requests.",
+      "category": "Brand and graphics",
+      "source": "Stoner’s Design",
+      "source_url": "https://www.instagram.com/reels/DfIgFpelLLa/",
+      "dependencies": [],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "9c6182fd79e7d835eee9dc1832689094701bb74b301c1d34c01f3a155a3984f4"
+    },
+    {
       "name": "creative-production-intake",
       "description": "Use when Creative Production is explicitly invoked or mentioned without a concrete request, when the user asks what Creative Production can do, or when the user wants help getting started without enough context to choose a workflow.",
       "category": "UI and frontend design",
@@ -1523,7 +1561,7 @@
       ],
       "starter": false,
       "added_in": "0.6.0",
-      "sha256": "ca416bd1ce607d1263c7c7a424410c89db44beb43506d3e315cd4101fa32d7b7"
+      "sha256": "7b65f87ed6fe39f8b86590f7f7b0330071847d5b55f6c5c137d62eef6eafd124"
     },
     {
       "name": "design-review",
@@ -1925,6 +1963,20 @@
       "sha256": "853c0085b724714e6fbf41c5363a03f4445f7d381ce9ca2b8e65cf9bf0de7b23"
     },
     {
+      "name": "edit-premiere-project",
+      "description": "Inspect, edit, verify, save, and export an open Adobe Premiere Pro project through the premiere-pro MCP server. Use for rough cuts, timeline assembly or cleanup, clip and track changes, transitions and effects, dialogue or audio adjustments, captions, clip metadata and XMP, project organization, frame inspection, and delivery exports.",
+      "category": "Motion and video",
+      "source": "leancoderkavy/premiere-pro-mcp",
+      "source_url": "https://github.com/leancoderkavy/premiere-pro-mcp/tree/7ebfd7f8e2b934d08ee34597ac662c6eea2f3a34/plugins/premiere-pro/skills/edit-premiere-project",
+      "dependencies": [
+        "Adobe Premiere Pro",
+        "Premiere Pro MCP bridge"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "dd6b07b07695157fc2e25f637fc9d7f598d3b3de2d03abcf0b2bda424f5e5d1b"
+    },
+    {
       "name": "effect-recipe-read",
       "description": "Reverse-engineer a video effect into a reusable JSON recipe: a local Qwen3-VL 8B reads START/MIDDLE/END frames of a reference clip and writes the end-frame and motion prompts, then an open LTX-2 + Qwen edit graph applies the recipe to the user's photo (forkfield). Use for \"make this effect with my photo\" from a reference clip.",
       "category": "Motion and video",
@@ -2004,6 +2056,19 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "4f9c347e3fd34edad0346ffc185606bb38e1291b3b98dd64288d42b3d0cb76c6"
+    },
+    {
+      "name": "ffmpeg-essentials",
+      "description": "Core FFmpeg and ffprobe recipes for trimming, joining, converting, resizing, compressing, speed changes, fades, audio extraction and GIF conversion. Use for any direct media transformation task, or when a video will not play, has odd dimensions, or is out of sync.",
+      "category": "Motion and video",
+      "source": "iamaanahmad/agents-video-editing-skills",
+      "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/ffmpeg-essentials",
+      "dependencies": [
+        "FFmpeg and ffprobe"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "2c3bcef9fa488289107f3a15cca4af3212ca82669ec60e611123096ff0fe5239"
     },
     {
       "name": "figma",
@@ -3974,6 +4039,20 @@
       "sha256": "d537d3b099c2529cffe35a2d21374e7ff2f56f4e9b9326c96715928fdad7aef5"
     },
     {
+      "name": "platform-export",
+      "description": "Export a finished master video for YouTube, YouTube Shorts, X/Twitter, LinkedIn, Instagram, TikTok, or website embeds with correct codec, size, loudness and aspect ratio. Use when the user asks to prepare, optimize, compress, or publish a video for a specific platform.",
+      "category": "Motion and video",
+      "source": "iamaanahmad/agents-video-editing-skills",
+      "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/platform-export",
+      "dependencies": [
+        "FFmpeg",
+        "Python 3 for batch exports"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "99b3d0a0e21d215347cd679dd0f7d68207041b8caf88267aa6d9bbfdbe07355e"
+    },
+    {
       "name": "playthru",
       "description": "For design and frontend tasks: Add a scripted, looping product demo to a website using the playthru library. A fake cursor glides over the real UI, clicks, types and zooms the camera in, with no video file. Use when the user wants a hero demo, product walkthrough, animated \"how it works\" section, or a self-playing demo of their app on a landing page, or mentions playthru.",
       "category": "Motion and video",
@@ -4470,6 +4549,21 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "a2c258ef4563fea94946b5aaa3b70f0f9ec04cebdd6ea0be91932a600d81596f"
+    },
+    {
+      "name": "reference-video-editor",
+      "description": "Edit supplied raw footage into a finished video using a text brief, a reference video, or both. Use for pacing and reference matching, cutting, color grading, dialogue cleanup, captions and export with local Python and FFmpeg. Use Remotion for optional graphics and check Premiere connectivity before editing.",
+      "category": "Motion and video",
+      "source": "Stoner’s Design",
+      "source_url": null,
+      "dependencies": [
+        "Python 3",
+        "FFmpeg and ffprobe",
+        "Optional faster-whisper and speech model"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "3db453a2eb3ab502bca7d308984d19edefaef4796107f84c4e9acfb8de799471"
     },
     {
       "name": "referrals",
@@ -5921,7 +6015,23 @@
       ],
       "starter": false,
       "added_in": "0.7.0",
-      "sha256": "252ec15948a00a142dbdea72494a4906b47edf410de468a8d3f61e0df3b19391"
+      "sha256": "8c82fde31356cecab0636413f0552c5db47ba15a09218dd90648169073c5a38d"
+    },
+    {
+      "name": "video-edit",
+      "description": "Optional talking-head toolkit for short videos. Use only when the user explicitly requests $video-edit or this specific template workflow. Ordinary footage edits and reference matching belong with reference-video-editor or video-editing.",
+      "category": "Motion and video",
+      "source": "yerinsabraham/video-edit-skill",
+      "source_url": "https://github.com/yerinsabraham/video-edit-skill/tree/fe3b1981a99dac66b71f40823c5f3e8b856cbdcd",
+      "dependencies": [
+        "Python 3.10+",
+        "FFmpeg and ffprobe",
+        "Whisper CLI or whisper.cpp with model files",
+        "Optional Node.js and HyperFrames"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "0705246e424f5b060dbf7d9adeb4814f8bd8c4ab1d220b332845cc8509d379f2"
     },
     {
       "name": "video-generator",
@@ -5964,6 +6074,20 @@
       "starter": false,
       "added_in": "0.6.0",
       "sha256": "36eb0aecd33bf8bb2d89c1ba56410ed1a49b954f0cb1de098fb6a5c26e20b2c1"
+    },
+    {
+      "name": "video-qa",
+      "description": "Quality-check a rendered video before delivery - probe resolution, fps, duration, codecs, loudness and clipping, detect black frames and silence, build a contact sheet, and verify playback compatibility. Use after any render or export, or when the user says a video looks or sounds wrong.",
+      "category": "Motion and video",
+      "source": "iamaanahmad/agents-video-editing-skills",
+      "source_url": "https://github.com/iamaanahmad/agents-video-editing-skills/tree/46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932/skills/video-qa",
+      "dependencies": [
+        "FFmpeg and ffprobe",
+        "Python 3 for the probe helper"
+      ],
+      "starter": false,
+      "added_in": "0.8.0",
+      "sha256": "e629a709501a6c9e46ddfb056b9b1bf7d8951cb984ed141a919dd7599a5f25ea"
     },
     {
       "name": "video-shotcraft",

@@ -1,7 +1,7 @@
 {
   "name": "stoners-design",
-  "version": "0.7.0",
-  "description": "473 design skills and a searchable design MCP for Gemini CLI.",
+  "version": "0.8.0",
+  "description": "482 design skills and a searchable design MCP for Gemini CLI.",
   "mcpServers": {
     "stoners-design": {
       "command": "node",

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Edit"
+  short_description: "Edit talking-head clips with a selected template"
+  default_prompt: "Use $video-edit to cut my selected talking-head clips and review the captions."
+policy:
+  allow_implicit_invocation: false
